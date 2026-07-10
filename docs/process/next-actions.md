@@ -106,7 +106,21 @@ git push
 
 ---
 
-## 7. 当前暂不启动的工作
+## 7. 完成阶段 4：BIAnalystAgent、Runtime 与 Events
+
+任务：
+
+- [x] 按 `docs/superpowers/plans/2026-07-10-bi-analyst-agent-runtime-events.md` 执行；
+- [x] 创建 `lib/runtime` 并实现 `createAgentRuntime`；
+- [x] 创建 `lib/agent` 并实现 `BIAnalystAgent`；
+- [x] 创建 `POST /api/agent/run`；
+- [x] 前端点击“运行 Agent”时调用 API；
+- [x] Timeline 展示真实运行事件；
+- [x] 保持 OpenAI、Action Trace 深化和部署在后续阶段。
+
+---
+
+## 8. 当前暂不启动的工作
 
 目标：
 

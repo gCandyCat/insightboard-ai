@@ -1,9 +1,30 @@
+"use client";
+
+import { useMemo, useState } from "react";
+
 import { A2UIRenderer } from "@/components/a2ui";
-import { mockAgentEvents, mockDashboardBlocks, mockSkillSummaries } from "@/lib/mock/agent-lab";
+import {
+  mockAgentEvents,
+  mockDashboardBlocks,
+  mockSkillSummaries,
+} from "@/lib/mock/agent-lab";
 import { ecommerceDataset, ecommerceDatasetSchema } from "@/lib/mock/ecommerce";
 import { defaultUserProfile } from "@/lib/profile";
-import type { AgentEventType, DatasetFieldType } from "@/types";
+import type {
+  AgentEventType,
+  AgentRunResponse,
+  AgentRunResult,
+  DatasetFieldType,
+} from "@/types";
 import { BlockLabel } from "./block-label";
+
+const defaultQuestion = "帮我分析这份电商销售数据，生成一个管理层仪表盘";
+
+function isAgentRunResult(
+  response: AgentRunResponse,
+): response is AgentRunResult {
+  return "status" in response && "events" in response && "blocks" in response;
+}
 
 function fieldTypeClass(type: DatasetFieldType) {
   if (type === "number") {
@@ -42,6 +63,58 @@ function eventDotClass(type: AgentEventType) {
 }
 
 export function WorkspaceView() {
+  const [question, setQuestion] = useState(defaultQuestion);
+  const [runResult, setRunResult] = useState<AgentRunResult | null>(null);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [isRunning, setIsRunning] = useState(false);
+
+  const events = runResult?.events ?? mockAgentEvents;
+  const blocks = runResult?.blocks ?? mockDashboardBlocks;
+  const runStatusLabel =
+    runResult?.status === "completed" ? "已完成" : "演示数据";
+
+  const outputSummary = useMemo(
+    () => `输出 ${blocks.length} 个 A2UI 区块`,
+    [blocks.length],
+  );
+
+  async function handleRunAgent() {
+    const trimmedQuestion = question.trim();
+
+    if (!trimmedQuestion) {
+      setErrorMessage("请输入一个分析问题。");
+      return;
+    }
+
+    setIsRunning(true);
+    setErrorMessage(null);
+
+    try {
+      const response = await fetch("/api/agent/run", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          question: trimmedQuestion,
+        }),
+      });
+
+      const payload = (await response.json()) as AgentRunResponse;
+
+      if (!response.ok || !isAgentRunResult(payload)) {
+        setErrorMessage("code" in payload ? payload.message : "Agent 运行失败。");
+        return;
+      }
+
+      setRunResult(payload);
+    } catch {
+      setErrorMessage("无法连接 Agent API，请稍后重试。");
+    } finally {
+      setIsRunning(false);
+    }
+  }
+
   return (
     <section className="grid min-h-[calc(100vh-190px)] grid-cols-1 gap-6 xl:grid-cols-[380px_minmax(460px,0.9fr)_minmax(620px,1.35fr)]">
       <div className="space-y-6">
@@ -135,19 +208,29 @@ export function WorkspaceView() {
           <h2 className="mt-5 text-xl font-semibold text-text-primary">
             向 BI 分析 Agent 提问
           </h2>
-          <div className="mt-5 rounded-control border border-border bg-muted-surface p-4">
-            <p className="min-h-20 text-sm leading-6 text-text-secondary">
-              帮我分析这份电商销售数据，生成一个管理层仪表盘
-            </p>
-          </div>
+          <textarea
+            className="mt-5 min-h-24 w-full resize-none rounded-control border border-border bg-muted-surface p-4 text-sm leading-6 text-text-primary outline-none transition-colors placeholder:text-text-muted focus:border-indigo-300"
+            onChange={(event) => setQuestion(event.target.value)}
+            value={question}
+          />
           <div className="mt-5 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
             <p className="text-sm font-medium text-text-muted">
               使用用户画像 + 数据集结构 + Skills
             </p>
-            <button className="h-12 rounded-control bg-primary px-6 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(79,70,229,0.26)]">
-              运行 Agent
+            <button
+              className="h-12 rounded-control bg-primary px-6 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(79,70,229,0.26)] disabled:cursor-not-allowed disabled:opacity-60"
+              disabled={isRunning}
+              onClick={handleRunAgent}
+              type="button"
+            >
+              {isRunning ? "运行中..." : "运行 Agent"}
             </button>
           </div>
+          {errorMessage && (
+            <p className="mt-4 rounded-control border border-rose-100 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-600">
+              {errorMessage}
+            </p>
+          )}
         </div>
 
         <div className="rounded-panel border border-border bg-card p-6 shadow-[var(--shadow-soft)]">
@@ -163,7 +246,7 @@ export function WorkspaceView() {
             </span>
           </div>
           <div className="mt-5 space-y-3">
-            {mockAgentEvents.map((event) => (
+            {events.map((event) => (
               <div
                 key={event.id}
                 className="grid grid-cols-[20px_1fr_auto] gap-4 rounded-control bg-muted-surface px-4 py-3"
@@ -204,14 +287,12 @@ export function WorkspaceView() {
           </span>
         </div>
 
-        <A2UIRenderer blocks={mockDashboardBlocks} />
+        <A2UIRenderer blocks={blocks} />
 
         <div className="mt-4 grid gap-3 rounded-control border border-border bg-muted-surface px-4 py-3 text-sm font-semibold text-text-secondary sm:grid-cols-3">
-          <span>运行 ID AIBI-0241</span>
-          <span className="text-success">运行状态 已完成</span>
-          <span className="text-accent">
-            输出 {mockDashboardBlocks.length} 个 A2UI 区块
-          </span>
+          <span>运行 ID {runResult?.runId ?? "AIBI-0241"}</span>
+          <span className="text-success">运行状态 {runStatusLabel}</span>
+          <span className="text-accent">{outputSummary}</span>
         </div>
       </div>
     </section>

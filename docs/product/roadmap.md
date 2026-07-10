@@ -11,11 +11,11 @@
 
 当前阶段：
 
-> 阶段 4：BIAnalystAgent、Runtime 与 Events
+> 阶段 5：Action Trace 与 Agent Lab 可观察性
 
 上一阶段：
 
-> 阶段 3：Typed Skills 与规则式 Dashboard（已完成）
+> 阶段 4：BIAnalystAgent、Runtime 与 Events（已完成）
 
 ---
 
@@ -150,13 +150,13 @@
 
 任务：
 
-- [ ] 实现 `createAgentRuntime`
-- [ ] 定义 `AgentEvent` 类型
-- [ ] 实现 `BIAnalystAgent`
-- [ ] 实现 `POST /api/agent/run`
-- [ ] 记录 started、tool_call、tool_result、dashboard_ready 和 error
-- [ ] 前端调用 API 并展示 Events Timeline
-- [ ] 添加加载和错误状态
+- [x] 实现 `createAgentRuntime`
+- [x] 定义 `AgentEvent` 类型
+- [x] 实现 `BIAnalystAgent`
+- [x] 实现 `POST /api/agent/run`
+- [x] 记录 started、tool_call、tool_result、dashboard_ready 和 error
+- [x] 前端调用 API 并展示 Events Timeline
+- [x] 添加加载和错误状态
 
 学习点：
 

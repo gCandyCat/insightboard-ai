@@ -1,3 +1,5 @@
+import type { A2UIBlock } from "./a2ui";
+
 export type AgentEventType =
   | "agent_started"
   | "thinking"
@@ -32,11 +34,23 @@ export type ToolCallSummary = {
   durationMs: number;
 };
 
+export type AgentRunStatus = "completed" | "failed";
+
+export type AgentRunRequest = {
+  question: string;
+};
+
+export type AgentRunError = {
+  code: "invalid_request" | "agent_run_failed";
+  message: string;
+};
+
 export type AgentRunResult = {
   runId: string;
+  status: AgentRunStatus;
   events: readonly AgentEvent[];
   trace: readonly ActionTraceStep[];
   blocks: readonly A2UIBlock[];
 };
 
-import type { A2UIBlock } from "./a2ui";
+export type AgentRunResponse = AgentRunResult | AgentRunError;
