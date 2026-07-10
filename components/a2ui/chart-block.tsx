@@ -1,3 +1,6 @@
+import { EChart } from "@/components/chart";
+import { buildEChartsOption } from "@/lib/chart";
+import { ecommerceOrders } from "@/lib/mock/ecommerce";
 import type { ChartBlock } from "@/types";
 import { BlockLabel } from "@/components/workspace/block-label";
 
@@ -10,8 +13,10 @@ export function ChartBlockView({
   block,
   size = "compact",
 }: ChartBlockViewProps) {
-  const placeholder = size === "wide" ? "ECharts container placeholder" : "Chart placeholder";
-  const heightClass = size === "wide" ? "h-56" : "h-48";
+  const height = size === "wide" ? 224 : 220;
+  const option = buildEChartsOption(block.plan, ecommerceOrders, {
+    viewport: size,
+  });
 
   return (
     <div className="rounded-control border border-border bg-muted-surface p-4">
@@ -28,10 +33,8 @@ export function ChartBlockView({
           </span>
         ) : null}
       </div>
-      <div
-        className={`mt-4 flex ${heightClass} items-center justify-center rounded-control bg-slate-200 text-sm font-semibold text-text-muted`}
-      >
-        {placeholder}
+      <div className="mt-4 rounded-control bg-white px-2 py-1">
+        <EChart option={option} height={height} />
       </div>
     </div>
   );

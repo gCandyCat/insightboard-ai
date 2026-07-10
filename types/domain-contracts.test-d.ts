@@ -22,6 +22,12 @@ import type {
   KpiBlockViewProps,
   TableBlockViewProps,
 } from "../components/a2ui";
+import type { EChartProps } from "../components/chart";
+import {
+  buildChartDataset,
+  buildEChartsOption,
+  createDashboardChartOptions,
+} from "../lib/chart";
 
 const order: EcommerceOrder = ecommerceOrders[0];
 const field: DatasetField = ecommerceDatasetSchema[0];
@@ -126,3 +132,23 @@ kpiViewProps.block.type satisfies "kpi";
 chartViewProps.block.type satisfies "chart";
 insightViewProps.block.type satisfies "insight";
 tableViewProps.block.type satisfies "table";
+
+const chartDataset = buildChartDataset(chartViewProps.block.plan, ecommerceOrders);
+const chartOption = buildEChartsOption(chartViewProps.block.plan, ecommerceOrders);
+const compactChartOption = buildEChartsOption(
+  chartViewProps.block.plan,
+  ecommerceOrders,
+  { viewport: "compact" },
+);
+const dashboardChartOptions = createDashboardChartOptions(mockDashboardBlocks, ecommerceOrders);
+
+const echartProps: EChartProps = {
+  option: chartOption,
+  height: 224,
+};
+
+chartDataset.rows[0].name satisfies string;
+chartDataset.rows[0].value satisfies number;
+dashboardChartOptions[0].option satisfies typeof chartOption;
+compactChartOption satisfies typeof chartOption;
+echartProps.height satisfies number;

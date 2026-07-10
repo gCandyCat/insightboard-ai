@@ -11,11 +11,11 @@
 
 当前阶段：
 
-> 阶段 1：Agent Lab 单页骨架与分析背景
+> 阶段 3：Typed Skills 与规则式 Dashboard
 
 上一阶段：
 
-> 阶段 0：项目工作台与文档初始化（已完成，待提交）
+> 阶段 2：A2UI-style Renderer 与 ECharts（已完成）
 
 ---
 
@@ -55,13 +55,13 @@
 
 任务：
 
-- [ ] 把默认首页改成 InsightBoard AI Agent Lab
-- [ ] 创建 Workspace / Agent Lab / Docs Notes 视图或 Tabs
-- [ ] 创建 Prompt 输入区、Profile 面板、Dataset Schema 面板
-- [ ] 定义 `EcommerceOrder`、`UserProfile`、`DatasetField` 等核心类型
-- [ ] 准备至少 30 条电商订单 Mock 数据
-- [ ] 创建默认 Profile
-- [ ] 展示 Dashboard 和 Agent Timeline 空状态
+- [x] 把默认首页改成 InsightBoard AI Agent Lab
+- [x] 创建 Workspace / Agent Lab / Docs Notes 视图或 Tabs
+- [x] 创建 Prompt 输入区、Profile 面板、Dataset Schema 面板
+- [x] 定义 `EcommerceOrder`、`UserProfile`、`DatasetField` 等核心类型
+- [x] 准备至少 30 条电商订单 Mock 数据
+- [x] 创建默认 Profile
+- [x] 展示 Dashboard 和 Agent Timeline 空状态
 
 学习点：
 
@@ -88,13 +88,13 @@
 
 任务：
 
-- [ ] 定义 `A2UIBlock` discriminated union
-- [ ] 实现 `A2UIRenderer`
-- [ ] 实现 KPI、Chart、Insight、Table Blocks
-- [ ] 实现数据聚合函数
-- [ ] 实现 ECharts option builder
-- [ ] 支持 line、bar、pie
-- [ ] 使用 Mock Blocks 组合完整 Dashboard
+- [x] 定义 `A2UIBlock` discriminated union
+- [x] 实现 `A2UIRenderer`
+- [x] 实现 KPI、Chart、Insight、Table Blocks
+- [x] 实现数据聚合函数
+- [x] 实现 ECharts option builder
+- [x] 支持 line、bar、pie
+- [x] 使用 Mock Blocks 组合完整 Dashboard
 
 学习点：
 

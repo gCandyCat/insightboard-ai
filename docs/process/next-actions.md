@@ -24,7 +24,7 @@
 - [x] 补充 README 和文档导航；
 - [x] 补充 AGENTS.md 项目上下文；
 - [ ] 人工快速阅读项目全景介绍；
-- [ ] 提交 commit。
+- [x] 提交 commit。
 
 推荐 commit message：
 
@@ -42,11 +42,11 @@ git push
 
 - [x] 确认第一版 UI 设计基准；
 - [x] 记录 `docs/ui-design.md`；
-- [ ] 删除 Next.js 默认首页内容；
-- [ ] 改成 InsightBoard AI Agent Lab；
-- [ ] 创建 Workspace / Agent Lab / Docs Notes 视图或 Tabs；
-- [ ] 添加 Prompt 输入框；
-- [ ] 添加 Profile、Dataset Schema、Dashboard、Agent Timeline 空状态。
+- [x] 删除 Next.js 默认首页内容；
+- [x] 改成 InsightBoard AI Agent Lab；
+- [x] 创建 Workspace / Agent Lab / Docs Notes 视图或 Tabs；
+- [x] 添加 Prompt 输入框；
+- [x] 添加 Profile、Dataset Schema、Dashboard、Agent Timeline 空状态。
 
 ---
 
@@ -54,13 +54,13 @@ git push
 
 任务：
 
-- [ ] 创建 `types/dataset.ts`
-- [ ] 创建 `types/profile.ts`
-- [ ] 创建 `types/chart.ts`
-- [ ] 创建 `types/a2ui.ts`
-- [ ] 创建 `types/agent.ts`
-- [ ] 准备至少 30 条电商订单 Mock 数据
-- [ ] 创建默认 User Profile
+- [x] 创建 `types/dataset.ts`
+- [x] 创建 `types/profile.ts`
+- [x] 创建 `types/chart.ts`
+- [x] 创建 `types/a2ui.ts`
+- [x] 创建 `types/agent.ts`
+- [x] 准备至少 30 条电商订单 Mock 数据
+- [x] 创建默认 User Profile
 
 ---
 
@@ -68,15 +68,15 @@ git push
 
 任务：
 
-- [ ] `components/workspace`
-- [ ] `components/agent-lab`
-- [ ] `components/a2ui`
-- [ ] `lib/mock`
-- [ ] `lib/profile`
+- [x] `components/workspace`
+- [x] `components/agent-lab`
+- [x] `components/a2ui`
+- [x] `lib/mock`
+- [x] `lib/profile`
 - [ ] `lib/skills`
 - [ ] `lib/agent`
 - [ ] `lib/runtime`
-- [ ] `lib/chart`
+- [x] `lib/chart`
 - [ ] `lib/ai`
 
 ---
@@ -85,11 +85,11 @@ git push
 
 任务：
 
-- [ ] 定义 `A2UIBlock` discriminated union
-- [ ] 创建 `A2UIRenderer`
-- [ ] 创建 KPI、Chart、Insight、Table Block 组件
-- [ ] 使用 Mock Blocks 渲染 Dashboard
-- [ ] 接入 ECharts line、bar、pie
+- [x] 定义 `A2UIBlock` discriminated union
+- [x] 创建 `A2UIRenderer`
+- [x] 创建 KPI、Chart、Insight、Table Block 组件
+- [x] 使用 Mock Blocks 渲染 Dashboard
+- [x] 接入 ECharts line、bar、pie
 
 ---
 

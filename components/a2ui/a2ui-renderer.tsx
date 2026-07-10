@@ -45,7 +45,7 @@ export function A2UIRenderer({ blocks }: A2UIRendererProps) {
       ) : null}
 
       {compactCharts.length > 0 ? (
-        <div className="mt-4 grid grid-cols-1 gap-3 lg:grid-cols-[1fr_220px]">
+        <div className="mt-4 grid grid-cols-1 gap-3 lg:grid-cols-2">
           {compactCharts.map((block) => (
             <ChartBlockView key={block.id} block={block} />
           ))}
