@@ -11,11 +11,11 @@
 
 当前阶段：
 
-> 阶段 3：Typed Skills 与规则式 Dashboard
+> 阶段 4：BIAnalystAgent、Runtime 与 Events
 
 上一阶段：
 
-> 阶段 2：A2UI-style Renderer 与 ECharts（已完成）
+> 阶段 3：Typed Skills 与规则式 Dashboard（已完成）
 
 ---
 
@@ -119,13 +119,13 @@
 
 任务：
 
-- [ ] 实现 `schemaSkill`
-- [ ] 实现 `chartSkill`
-- [ ] 实现 `insightSkill`
-- [ ] 实现 `dashboardSkill`
-- [ ] 创建 `skillRegistry`
-- [ ] 为每个 Skill 定义明确输入输出
-- [ ] 实现 rule-based dashboard planner
+- [x] 实现 `schemaSkill`
+- [x] 实现 `chartSkill`
+- [x] 实现 `insightSkill`
+- [x] 实现 `dashboardSkill`
+- [x] 创建 `skillRegistry`
+- [x] 为每个 Skill 定义明确输入输出
+- [x] 实现 rule-based dashboard planner
 
 学习点：
 

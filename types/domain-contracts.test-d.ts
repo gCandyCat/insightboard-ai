@@ -6,6 +6,7 @@ import type {
   UserProfile,
 } from "./index";
 import {
+  ecommerceDataset,
   ecommerceDatasetSchema,
   ecommerceOrders,
 } from "../lib/mock/ecommerce";
@@ -28,6 +29,23 @@ import {
   buildEChartsOption,
   createDashboardChartOptions,
 } from "../lib/chart";
+import type {
+  ChartSkillOutput,
+  DashboardSkillOutput,
+  InsightSkillOutput,
+  SchemaSkillOutput,
+  SkillExecutionContext,
+  SkillName,
+  SkillResult,
+} from "../lib/skills";
+import {
+  chartSkill,
+  createRuleBasedDashboard,
+  dashboardSkill,
+  insightSkill,
+  schemaSkill,
+  skillRegistry,
+} from "../lib/skills";
 
 const order: EcommerceOrder = ecommerceOrders[0];
 const field: DatasetField = ecommerceDatasetSchema[0];
@@ -152,3 +170,44 @@ chartDataset.rows[0].value satisfies number;
 dashboardChartOptions[0].option satisfies typeof chartOption;
 compactChartOption satisfies typeof chartOption;
 echartProps.height satisfies number;
+
+const skillContext: SkillExecutionContext = {
+  question: "帮我生成一个管理层仪表盘",
+  profile: defaultUserProfile,
+  dataset: ecommerceDataset,
+  orders: ecommerceOrders,
+};
+
+const schemaResult = schemaSkill.run({
+  dataset: ecommerceDataset,
+  requestedFields: ["order_date", "sales", "profit", "region", "category"],
+});
+
+const schemaMissingResult = schemaSkill.run({
+  dataset: ecommerceDataset,
+  requestedFields: ["sales", "profit", "not_a_real_field" as never],
+});
+
+const chartResult = chartSkill.run({
+  context: skillContext,
+  schema: schemaResult.output,
+});
+
+const insightResult = insightSkill.run({
+  context: skillContext,
+  charts: chartResult.output.charts,
+});
+
+const dashboardResult = dashboardSkill.run(skillContext);
+const ruleBasedDashboard = createRuleBasedDashboard(skillContext);
+
+schemaResult satisfies SkillResult<SchemaSkillOutput>;
+schemaMissingResult.output.missingFieldNames[0] satisfies string;
+chartResult satisfies SkillResult<ChartSkillOutput>;
+insightResult satisfies SkillResult<InsightSkillOutput>;
+dashboardResult satisfies SkillResult<DashboardSkillOutput>;
+dashboardResult.output.blocks[0] satisfies A2UIBlock;
+ruleBasedDashboard.blocks[0] satisfies A2UIBlock;
+ruleBasedDashboard.summaries[0] satisfies string;
+skillRegistry.schemaSkill.name satisfies SkillName;
+skillRegistry.dashboardSkill.name satisfies SkillName;

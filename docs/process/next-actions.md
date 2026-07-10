@@ -73,7 +73,7 @@ git push
 - [x] `components/a2ui`
 - [x] `lib/mock`
 - [x] `lib/profile`
-- [ ] `lib/skills`
+- [x] `lib/skills`
 - [ ] `lib/agent`
 - [ ] `lib/runtime`
 - [x] `lib/chart`
@@ -93,7 +93,20 @@ git push
 
 ---
 
-## 6. 当前暂不启动的工作
+## 6. 完成阶段 3：Typed Skills 与规则式 Dashboard
+
+任务：
+
+- [x] 按 `docs/superpowers/plans/2026-07-10-typed-skills-rule-based-dashboard.md` 执行；
+- [x] 创建 `lib/skills` 目录和 Skill 契约；
+- [x] 实现 `schemaSkill`、`chartSkill`、`insightSkill` 和 `dashboardSkill`；
+- [x] 创建 `skillRegistry`；
+- [x] 用 rule-based planner 生成受控 A2UI Blocks；
+- [x] 保持 OpenAI、Runtime、API 和部署工作在后续阶段。
+
+---
+
+## 7. 当前暂不启动的工作
 
 目标：
 
