@@ -1,0 +1,3246 @@
+{
+  "version": "2.14",
+  "children": [
+    {
+      "type": "frame",
+      "id": "T9UFO6",
+      "x": 0,
+      "y": 0,
+      "name": "Workspace Page",
+      "clip": true,
+      "width": 1440,
+      "height": 1100,
+      "fill": "#F8FAFC",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Y2kQUh",
+          "name": "Global Header",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#FFFFFFF2",
+          "stroke": "#E2E8F0",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "padding": [
+            0,
+            32
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "g7KtDB",
+              "name": "Product Identity",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MtUJ8",
+                  "name": "Product Name",
+                  "fill": "$text-primary",
+                  "content": "InsightBoard AI Agent Lab",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 19,
+                  "fontWeight": "650"
+                },
+                {
+                  "type": "text",
+                  "id": "bsJ4M",
+                  "name": "Product Subtitle",
+                  "fill": "$text-secondary",
+                  "content": "Agentic BI 学习工作台",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eUYIK",
+              "name": "Header Actions",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vmshm",
+                  "name": "Run Demo Button",
+                  "height": 36,
+                  "fill": "#4F46E5",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#4F46E529",
+                    "offset": {
+                      "x": 0,
+                      "y": 6
+                    },
+                    "blur": 14
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "V1DGm",
+                      "name": "Run Demo Button Label",
+                      "fill": "#FFFFFF",
+                      "content": "运行演示",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wp2SZ",
+                  "name": "View Docs Button",
+                  "height": 36,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B14",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 10
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PeG6s",
+                      "name": "View Docs Button Label",
+                      "fill": "#0F172A",
+                      "content": "查看文档",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w6JDg",
+                  "name": "GitHub Button",
+                  "height": 36,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B14",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 10
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IwcCa",
+                      "name": "GitHub Button Label",
+                      "fill": "#0F172A",
+                      "content": "GitHub",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Spp4c",
+          "name": "Primary Navigation",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#F8FAFCF2",
+          "stroke": "#E2E8F0",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 8,
+          "padding": [
+            0,
+            32
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "T3xyZ",
+              "name": "Workspace Navigation",
+              "height": 36,
+              "fill": "#EEF2FF",
+              "cornerRadius": 10,
+              "stroke": "#E2E8F0",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HexlV",
+                  "name": "Workspace Navigation Label",
+                  "fill": "#3730A3",
+                  "content": "工作台",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "650"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Dr5Da",
+              "name": "Agent Lab Navigation",
+              "height": 36,
+              "fill": "#FFFFFF00",
+              "cornerRadius": 10,
+              "stroke": "#E2E8F0",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CyVEZ",
+                  "name": "Agent Lab Navigation Label",
+                  "fill": "#475569",
+                  "content": "Agent 实验室",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hIR5k",
+              "name": "Docs Notes Navigation",
+              "height": 36,
+              "fill": "#FFFFFF00",
+              "cornerRadius": 10,
+              "stroke": "#E2E8F0",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "k00faR",
+                  "name": "Docs Notes Navigation Label",
+                  "fill": "#475569",
+                  "content": "文档笔记",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cp1rO",
+          "name": "Workspace Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 20,
+          "padding": [
+            24,
+            32,
+            32,
+            32
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "AjrMh",
+              "name": "Workspace Left Column",
+              "width": 300,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Tux8M",
+                  "name": "User Profile Card",
+                  "width": "fill_container",
+                  "height": 190,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B1A",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N3Aw8Q",
+                      "name": "ProfilePanel Component Label",
+                      "fill": "$code-bg",
+                      "cornerRadius": 6,
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "padding": [
+                        5,
+                        8
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iNAVP",
+                          "name": "ProfilePanel Component Label Text",
+                          "fill": "$cyan",
+                          "content": "ProfilePanel",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "J7K7rE",
+                      "name": "User Profile Heading",
+                      "fill": "$text-primary",
+                      "content": "用户画像",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 16,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FQ3wD",
+                      "name": "Profile Attributes",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Dxibi",
+                          "name": "Profile Left",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "MMU8I",
+                              "name": "Role Badge",
+                              "fill": "#A78BFA20",
+                              "cornerRadius": 7,
+                              "stroke": "#A78BFA55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "jKK79",
+                                  "name": "Role Badge Text",
+                                  "fill": "#A78BFA",
+                                  "content": "创始人",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "z1nCC",
+                              "name": "Industry Badge",
+                              "fill": "#22D3EE20",
+                              "cornerRadius": 7,
+                              "stroke": "#22D3EE55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "bgJbc",
+                                  "name": "Industry Badge Text",
+                                  "fill": "#22D3EE",
+                                  "content": "电商",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "S6UHkL",
+                          "name": "Profile Right",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "aLPIk",
+                              "name": "Depth Badge",
+                              "fill": "#60A5FA20",
+                              "cornerRadius": 7,
+                              "stroke": "#60A5FA55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "D9VmKV",
+                                  "name": "Depth Badge Text",
+                                  "fill": "#60A5FA",
+                                  "content": "简洁",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "o3Ght",
+                              "name": "Style Badge",
+                              "fill": "#34D39920",
+                              "cornerRadius": 7,
+                              "stroke": "#34D39955",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "dyp8t",
+                                  "name": "Style Badge Text",
+                                  "fill": "#34D399",
+                                  "content": "管理层",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sGg2I",
+                  "name": "Dataset Schema Card",
+                  "width": "fill_container",
+                  "height": 398,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B1A",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yKzu6",
+                      "name": "DatasetSchemaPanel Component Label",
+                      "fill": "$code-bg",
+                      "cornerRadius": 6,
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "padding": [
+                        5,
+                        8
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CkgBS",
+                          "name": "DatasetSchemaPanel Component Label Text",
+                          "fill": "$cyan",
+                          "content": "DatasetSchemaPanel",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "kky2W",
+                      "name": "Dataset Schema Heading",
+                      "fill": "$text-primary",
+                      "content": "数据集结构",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 16,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kbCSP",
+                      "name": "Dataset Schema Caption",
+                      "fill": "$text-secondary",
+                      "content": "ecommerce_orders · 7 个字段",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vlMat",
+                      "name": "Schema Field List",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dRDbX",
+                          "name": "order_date Schema Row",
+                          "width": "fill_container",
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "l6l7a",
+                              "name": "order_date Field",
+                              "fill": "$text-primary",
+                              "content": "order_date",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ZPbt4",
+                              "name": "order_date Type Badge",
+                              "fill": "#60A5FA20",
+                              "cornerRadius": 7,
+                              "stroke": "#60A5FA55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "k9Bo3",
+                                  "name": "order_date Type Badge Text",
+                                  "fill": "#60A5FA",
+                                  "content": "date",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "H8S1Yi",
+                          "name": "category Schema Row",
+                          "width": "fill_container",
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qfzAP",
+                              "name": "category Field",
+                              "fill": "$text-primary",
+                              "content": "category",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "NgGDb",
+                              "name": "category Type Badge",
+                              "fill": "#22D3EE20",
+                              "cornerRadius": 7,
+                              "stroke": "#22D3EE55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "I36puY",
+                                  "name": "category Type Badge Text",
+                                  "fill": "#22D3EE",
+                                  "content": "category",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "prdCZ",
+                          "name": "region Schema Row",
+                          "width": "fill_container",
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Cxtb3",
+                              "name": "region Field",
+                              "fill": "$text-primary",
+                              "content": "region",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mwRi0",
+                              "name": "region Type Badge",
+                              "fill": "#22D3EE20",
+                              "cornerRadius": 7,
+                              "stroke": "#22D3EE55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cBQpm",
+                                  "name": "region Type Badge Text",
+                                  "fill": "#22D3EE",
+                                  "content": "category",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gTR5t",
+                          "name": "sales Schema Row",
+                          "width": "fill_container",
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tpnxn",
+                              "name": "sales Field",
+                              "fill": "$text-primary",
+                              "content": "sales",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "dHgtL",
+                              "name": "sales Type Badge",
+                              "fill": "#A78BFA20",
+                              "cornerRadius": 7,
+                              "stroke": "#A78BFA55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "zBvU2",
+                                  "name": "sales Type Badge Text",
+                                  "fill": "#A78BFA",
+                                  "content": "number",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SejvZ",
+                          "name": "quantity Schema Row",
+                          "width": "fill_container",
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "P9ijZg",
+                              "name": "quantity Field",
+                              "fill": "$text-primary",
+                              "content": "quantity",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "aO69U",
+                              "name": "quantity Type Badge",
+                              "fill": "#A78BFA20",
+                              "cornerRadius": 7,
+                              "stroke": "#A78BFA55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Bmatp",
+                                  "name": "quantity Type Badge Text",
+                                  "fill": "#A78BFA",
+                                  "content": "number",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K60GHV",
+                          "name": "profit Schema Row",
+                          "width": "fill_container",
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZWK4o",
+                              "name": "profit Field",
+                              "fill": "$text-primary",
+                              "content": "profit",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Dadyk",
+                              "name": "profit Type Badge",
+                              "fill": "#A78BFA20",
+                              "cornerRadius": 7,
+                              "stroke": "#A78BFA55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Gc2XD",
+                                  "name": "profit Type Badge Text",
+                                  "fill": "#A78BFA",
+                                  "content": "number",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B64ADn",
+                          "name": "customer_type Schema Row",
+                          "width": "fill_container",
+                          "height": 34,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "g2XL9",
+                              "name": "customer_type Field",
+                              "fill": "$text-primary",
+                              "content": "customer_type",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "wnnXV",
+                              "name": "customer_type Type Badge",
+                              "fill": "#22D3EE20",
+                              "cornerRadius": 7,
+                              "stroke": "#22D3EE55",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "L6jFm",
+                                  "name": "customer_type Type Badge Text",
+                                  "fill": "#22D3EE",
+                                  "content": "category",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "coVJD",
+                  "name": "Available Skills Card",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B1A",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Qekb9",
+                      "name": "SkillList Component Label",
+                      "fill": "$code-bg",
+                      "cornerRadius": 6,
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "padding": [
+                        5,
+                        8
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "g3Xi4",
+                          "name": "SkillList Component Label Text",
+                          "fill": "$cyan",
+                          "content": "SkillList",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "tpx3h",
+                      "name": "Available Skills Heading",
+                      "fill": "$text-primary",
+                      "content": "可用技能",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 16,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fKoso",
+                      "name": "Skill Items",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TV2An",
+                          "name": "schemaSkill Skill",
+                          "width": "fill_container",
+                          "height": 32,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "S3HTh",
+                              "name": "schemaSkill Dot",
+                              "fill": "#22D3EE",
+                              "width": 7,
+                              "height": 7
+                            },
+                            {
+                              "type": "text",
+                              "id": "zvZUS",
+                              "name": "schemaSkill Name",
+                              "fill": "$text-primary",
+                              "content": "schemaSkill",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "dteuE",
+                              "name": "schemaSkill Status",
+                              "fill": "$text-muted",
+                              "content": "就绪",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "joSs8",
+                          "name": "chartSkill Skill",
+                          "width": "fill_container",
+                          "height": 32,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "f9X8n",
+                              "name": "chartSkill Dot",
+                              "fill": "#A78BFA",
+                              "width": 7,
+                              "height": 7
+                            },
+                            {
+                              "type": "text",
+                              "id": "cejc1",
+                              "name": "chartSkill Name",
+                              "fill": "$text-primary",
+                              "content": "chartSkill",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "tPpqz",
+                              "name": "chartSkill Status",
+                              "fill": "$text-muted",
+                              "content": "就绪",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "r5cqCj",
+                          "name": "dashboardSkill Skill",
+                          "width": "fill_container",
+                          "height": 32,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "p13gY",
+                              "name": "dashboardSkill Dot",
+                              "fill": "#6366F1",
+                              "width": 7,
+                              "height": 7
+                            },
+                            {
+                              "type": "text",
+                              "id": "f787p",
+                              "name": "dashboardSkill Name",
+                              "fill": "$text-primary",
+                              "content": "dashboardSkill",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ETDAq",
+                              "name": "dashboardSkill Status",
+                              "fill": "$text-muted",
+                              "content": "就绪",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zvooB",
+                          "name": "insightSkill Skill",
+                          "width": "fill_container",
+                          "height": 32,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "Gj36u",
+                              "name": "insightSkill Dot",
+                              "fill": "#34D399",
+                              "width": 7,
+                              "height": 7
+                            },
+                            {
+                              "type": "text",
+                              "id": "Cnj0o",
+                              "name": "insightSkill Name",
+                              "fill": "$text-primary",
+                              "content": "insightSkill",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "E3IOzt",
+                              "name": "insightSkill Status",
+                              "fill": "$text-muted",
+                              "content": "就绪",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yCSnQ",
+              "name": "Workspace Center Column",
+              "width": 480,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ufLB4",
+                  "name": "Ask Agent Card",
+                  "width": "fill_container",
+                  "height": 274,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B1A",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qGEka",
+                      "name": "PromptInput Component Label",
+                      "fill": "$code-bg",
+                      "cornerRadius": 6,
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "padding": [
+                        5,
+                        8
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "meDC4",
+                          "name": "PromptInput Component Label Text",
+                          "fill": "$cyan",
+                          "content": "PromptInput",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "tBCXp",
+                      "name": "Ask Agent Heading",
+                      "fill": "$text-primary",
+                      "content": "向 BI 分析 Agent 提问",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 18,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a4btTq",
+                      "name": "Agent Prompt Textarea",
+                      "width": "fill_container",
+                      "height": 92,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 12,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "padding": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Jd6eW",
+                          "name": "Agent Prompt Placeholder",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "帮我分析这份电商销售数据，生成一个管理层仪表盘",
+                          "lineHeight": 1.5,
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qfjlf",
+                      "name": "Prompt Footer",
+                      "width": "fill_container",
+                      "fill": "#FFFFFF00",
+                      "stroke": "#FFFFFF00",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "K5zP1",
+                          "name": "Prompt Context Hint",
+                          "fill": "$text-muted",
+                          "content": "使用用户画像 + 数据集结构 + Skills",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y3wJBG",
+                          "name": "Run Agent Button",
+                          "height": 38,
+                          "fill": "#4F46E5",
+                          "cornerRadius": 10,
+                          "stroke": "#E2E8F0",
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#4F46E529",
+                            "offset": {
+                              "x": 0,
+                              "y": 6
+                            },
+                            "blur": 14
+                          },
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            15
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "BL1eL",
+                              "name": "Run Agent Icon",
+                              "width": 14,
+                              "height": 14,
+                              "icon": "play",
+                              "library": "lucide",
+                              "fill": "#FFFFFF"
+                            },
+                            {
+                              "type": "text",
+                              "id": "JNIOJ",
+                              "name": "Run Agent Label",
+                              "fill": "#FFFFFF",
+                              "content": "运行 Agent",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 12,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w5T1fE",
+                  "name": "Agent Runtime Timeline Card",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B1A",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "eMpbB",
+                      "name": "AgentTimeline Component Label",
+                      "fill": "$code-bg",
+                      "cornerRadius": 6,
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "padding": [
+                        5,
+                        8
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uE3VN",
+                          "name": "AgentTimeline Component Label Text",
+                          "fill": "$cyan",
+                          "content": "AgentTimeline",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KLhp4",
+                      "name": "Timeline Header",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vWdqd",
+                          "name": "Timeline Heading",
+                          "fill": "$text-primary",
+                          "content": "Agent 运行时间线",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 17,
+                          "fontWeight": "650"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U7Ff9",
+                          "name": "Timeline Live Badge",
+                          "fill": "#10B98120",
+                          "cornerRadius": 7,
+                          "stroke": "#10B98155",
+                          "strokeWidth": 1,
+                          "gap": 6,
+                          "padding": [
+                            5,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "sVBU5",
+                              "name": "Timeline Live Dot",
+                              "fill": "$success",
+                              "width": 6,
+                              "height": 6
+                            },
+                            {
+                              "type": "text",
+                              "id": "vhOZ5",
+                              "name": "Timeline Live Text",
+                              "fill": "$success",
+                              "content": "实时",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f9Zj8",
+                      "name": "Runtime Event List",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wWcmr",
+                          "name": "agent_started Event",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "v9m4uO",
+                              "name": "agent_started Track",
+                              "width": 18,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "j6qO6",
+                                  "name": "agent_started Dot",
+                                  "fill": "#94A3B8",
+                                  "width": 9,
+                                  "height": 9,
+                                  "stroke": "#0B1020",
+                                  "strokeWidth": 2
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "HvopN",
+                                  "name": "agent_started Line",
+                                  "fill": "$border",
+                                  "width": 1,
+                                  "height": 38
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Qtv0W",
+                              "name": "agent_started Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                0,
+                                8,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "D7xRh5",
+                                  "name": "agent_started Name",
+                                  "fill": "#94A3B8",
+                                  "content": "agent_started",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "J1g6GY",
+                                  "name": "agent_started Detail",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "运行上下文已初始化",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nNdBR",
+                          "name": "thinking Event",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "l6nfB",
+                              "name": "thinking Track",
+                              "width": 18,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "weQwL",
+                                  "name": "thinking Dot",
+                                  "fill": "#A78BFA",
+                                  "width": 9,
+                                  "height": 9,
+                                  "stroke": "#0B1020",
+                                  "strokeWidth": 2
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "a1JPZ",
+                                  "name": "thinking Line",
+                                  "fill": "$border",
+                                  "width": 1,
+                                  "height": 38
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "tLMDy",
+                              "name": "thinking Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                0,
+                                8,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "knRvu",
+                                  "name": "thinking Name",
+                                  "fill": "#A78BFA",
+                                  "content": "thinking",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "q7W9t0",
+                                  "name": "thinking Detail",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "正在规划管理层仪表盘",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "R6lFvP",
+                          "name": "tool_call: schemaSkill Event",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ikAc6",
+                              "name": "tool_call: schemaSkill Track",
+                              "width": 18,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "hria2",
+                                  "name": "tool_call: schemaSkill Dot",
+                                  "fill": "#22D3EE",
+                                  "width": 9,
+                                  "height": 9,
+                                  "stroke": "#0B1020",
+                                  "strokeWidth": 2
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "vRxNn",
+                                  "name": "tool_call: schemaSkill Line",
+                                  "fill": "$border",
+                                  "width": 1,
+                                  "height": 38
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "YZcdh",
+                              "name": "tool_call: schemaSkill Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                0,
+                                8,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "z1JWjT",
+                                  "name": "tool_call: schemaSkill Name",
+                                  "fill": "#22D3EE",
+                                  "content": "tool_call: schemaSkill",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "B6HRHT",
+                                  "name": "tool_call: schemaSkill Detail",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "正在检查字段与语义类型",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "orpDP",
+                          "name": "tool_result Event",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "jGrjE",
+                              "name": "tool_result Track",
+                              "width": 18,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "bpyJF",
+                                  "name": "tool_result Dot",
+                                  "fill": "#94A3B8",
+                                  "width": 9,
+                                  "height": 9,
+                                  "stroke": "#0B1020",
+                                  "strokeWidth": 2
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "hr6p8",
+                                  "name": "tool_result Line",
+                                  "fill": "$border",
+                                  "width": 1,
+                                  "height": 38
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Zxskb",
+                              "name": "tool_result Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                0,
+                                8,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "J7rtm",
+                                  "name": "tool_result Name",
+                                  "fill": "#94A3B8",
+                                  "content": "tool_result",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "NPxCT",
+                                  "name": "tool_result Detail",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "已发现 7 个有效字段",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F1DzD",
+                          "name": "tool_call: dashboardSkill Event",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Lc7Yd",
+                              "name": "tool_call: dashboardSkill Track",
+                              "width": 18,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "Cr1VM",
+                                  "name": "tool_call: dashboardSkill Dot",
+                                  "fill": "#22D3EE",
+                                  "width": 9,
+                                  "height": 9,
+                                  "stroke": "#0B1020",
+                                  "strokeWidth": 2
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "LbqNE",
+                                  "name": "tool_call: dashboardSkill Line",
+                                  "fill": "$border",
+                                  "width": 1,
+                                  "height": 38
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mkxnx",
+                              "name": "tool_call: dashboardSkill Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                0,
+                                8,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "pgiNl",
+                                  "name": "tool_call: dashboardSkill Name",
+                                  "fill": "#22D3EE",
+                                  "content": "tool_call: dashboardSkill",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "k926i",
+                                  "name": "tool_call: dashboardSkill Detail",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "正在构建结构化仪表盘计划",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zeL3Z",
+                          "name": "dashboard_ready Event",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "stroke": "#E2E8F0",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kt0fK",
+                              "name": "dashboard_ready Track",
+                              "width": 18,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "GQDRu",
+                                  "name": "dashboard_ready Dot",
+                                  "fill": "#10B981",
+                                  "width": 9,
+                                  "height": 9,
+                                  "stroke": "#0B1020",
+                                  "strokeWidth": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Q9jJT",
+                              "name": "dashboard_ready Body",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                0,
+                                0,
+                                8,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "gLwgF",
+                                  "name": "dashboard_ready Name",
+                                  "fill": "#10B981",
+                                  "content": "dashboard_ready",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "H62wH",
+                                  "name": "dashboard_ready Detail",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "已验证的 A2UI 区块已就绪",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GWNzQ",
+              "name": "Workspace Dashboard Column",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "na4Lh",
+                  "name": "Generated Dashboard Card",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B1A",
+                    "offset": {
+                      "x": 0,
+                      "y": 12
+                    },
+                    "blur": 32
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "m29wmI",
+                      "name": "Generated Dashboard Header",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NbvcD",
+                          "name": "Generated Dashboard Titles",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CgAgF",
+                              "name": "A2UIRenderer Component Label",
+                              "fill": "$code-bg",
+                              "cornerRadius": 6,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                4,
+                                7
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Wz63u",
+                                  "name": "A2UIRenderer Component Label Text",
+                                  "fill": "$cyan",
+                                  "content": "A2UIRenderer",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "pvIId",
+                              "name": "Generated Dashboard Title",
+                              "fill": "$text-primary",
+                              "content": "生成的仪表盘",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 19,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DGCP7",
+                              "name": "Generated Dashboard Subtitle",
+                              "fill": "$text-secondary",
+                              "content": "由 Agent 输出渲染的 A2UI 区块",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sVUzj",
+                          "name": "Dashboard Ready Badge",
+                          "fill": "#ECFDF5",
+                          "cornerRadius": 8,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "gap": 6,
+                          "padding": [
+                            6,
+                            9
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "j1DSF",
+                              "name": "Dashboard Ready Dot",
+                              "fill": "$success",
+                              "width": 7,
+                              "height": 7
+                            },
+                            {
+                              "type": "text",
+                              "id": "H74zI",
+                              "name": "Dashboard Ready Text",
+                              "fill": "$success",
+                              "content": "已验证",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JuJ2L",
+                      "name": "KPI Blocks",
+                      "width": "fill_container",
+                      "height": 104,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zcXZd",
+                          "name": "Total Sales KPI Card",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 12,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "e9eGgD",
+                              "name": "KpiBlock Component Label",
+                              "fill": "$code-bg",
+                              "cornerRadius": 6,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                4,
+                                7
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "OgW2n",
+                                  "name": "KpiBlock Component Label Text",
+                                  "fill": "$cyan",
+                                  "content": "KpiBlock",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "urO2l",
+                              "name": "Total Sales KPI Label",
+                              "fill": "$text-secondary",
+                              "content": "销售总额",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "N6U9pZ",
+                              "name": "Total Sales KPI Value",
+                              "fill": "$text-primary",
+                              "content": "¥128万",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "W9h4m8",
+                              "name": "Total Sales KPI Delta",
+                              "fill": "#34D399",
+                              "content": "+12.4%",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jz124",
+                          "name": "Total Profit KPI Card",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 12,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "T65W0",
+                              "name": "KpiBlock Component Label",
+                              "fill": "$code-bg",
+                              "cornerRadius": 6,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                4,
+                                7
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "MVcq9",
+                                  "name": "KpiBlock Component Label Text",
+                                  "fill": "$cyan",
+                                  "content": "KpiBlock",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ih8cw",
+                              "name": "Total Profit KPI Label",
+                              "fill": "$text-secondary",
+                              "content": "利润总额",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "XPRG5",
+                              "name": "Total Profit KPI Value",
+                              "fill": "$text-primary",
+                              "content": "¥24.6万",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yqyek",
+                              "name": "Total Profit KPI Delta",
+                              "fill": "#34D399",
+                              "content": "+8.7%",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DXFUt",
+                          "name": "Orders KPI Card",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 12,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "s5qEj",
+                              "name": "KpiBlock Component Label",
+                              "fill": "$code-bg",
+                              "cornerRadius": 6,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                4,
+                                7
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "NGvBC",
+                                  "name": "KpiBlock Component Label Text",
+                                  "fill": "$cyan",
+                                  "content": "KpiBlock",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "VHNrb",
+                              "name": "Orders KPI Label",
+                              "fill": "$text-secondary",
+                              "content": "订单数",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "M0h1y",
+                              "name": "Orders KPI Value",
+                              "fill": "$text-primary",
+                              "content": "4,862",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "E8DKDD",
+                              "name": "Orders KPI Delta",
+                              "fill": "#60A5FA",
+                              "content": "+5.2%",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SBTVY",
+                      "name": "Monthly Sales Trend Chart Card",
+                      "width": "fill_container",
+                      "height": 202,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 12,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "S9ooN",
+                          "name": "Monthly Sales Trend Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "plFLE",
+                              "name": "Monthly Sales Trend Titles",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Q5mrv3",
+                                  "name": "ChartBlock Component Label",
+                                  "fill": "$code-bg",
+                                  "cornerRadius": 6,
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    4,
+                                    7
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "DGRtb",
+                                      "name": "ChartBlock Component Label Text",
+                                      "fill": "$cyan",
+                                      "content": "ChartBlock",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "cSQj7",
+                                  "name": "Monthly Sales Trend Title",
+                                  "fill": "$text-primary",
+                                  "content": "月度销售趋势",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 13,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ClIJ9",
+                              "name": "Monthly Sales Trend Metric",
+                              "fill": "$blue",
+                              "content": "+18.6% 同比",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "g5SAxT",
+                          "name": "Monthly Sales Trend Plot",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$code-bg",
+                          "cornerRadius": 8,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "K9qFoh",
+                              "x": 12,
+                              "y": 28,
+                              "name": "Trend Grid Line 28",
+                              "fill": "#26324488",
+                              "width": 472,
+                              "height": 1
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "G8Devk",
+                              "x": 12,
+                              "y": 62,
+                              "name": "Trend Grid Line 62",
+                              "fill": "#26324488",
+                              "width": 472,
+                              "height": 1
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "oJH7v",
+                              "x": 12,
+                              "y": 96,
+                              "name": "Trend Grid Line 96",
+                              "fill": "#26324488",
+                              "width": 472,
+                              "height": 1
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "FvHrV",
+                              "x": 12,
+                              "y": 120,
+                              "name": "Trend Grid Line 130",
+                              "fill": "#26324488",
+                              "width": 472,
+                              "height": 1
+                            },
+                            {
+                              "type": "path",
+                              "id": "jeQsI",
+                              "x": 12,
+                              "y": 14,
+                              "name": "Sales Trend Area",
+                              "geometry": "M0 100l60-12 60 4 60-30 60 10 60-30 60 10 60-32 70 14 0 84-490 0z",
+                              "viewBox": [
+                                0,
+                                0,
+                                490,
+                                118
+                              ],
+                              "fill": "#60A5FA22",
+                              "width": 472,
+                              "height": 105
+                            },
+                            {
+                              "type": "path",
+                              "id": "qN1Q8",
+                              "x": 12,
+                              "y": 14,
+                              "name": "Sales Trend Line",
+                              "geometry": "M0 100l60-12 60 4 60-30 60 10 60-30 60 10 60-32 70 14",
+                              "viewBox": [
+                                0,
+                                0,
+                                490,
+                                118
+                              ],
+                              "fill": "#00000000",
+                              "width": 472,
+                              "height": 105,
+                              "stroke": "$blue",
+                              "strokeWidth": 3,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "C0MJBC",
+                      "name": "Dashboard Secondary Charts",
+                      "width": "fill_container",
+                      "height": 196,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SSCRt",
+                          "name": "Category Sales Chart Card",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 12,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "m0HHYH",
+                              "name": "Category Sales Header",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "YLf63",
+                                  "name": "Category Sales Titles",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "qDz4k",
+                                      "name": "ChartBlock Component Label",
+                                      "fill": "$code-bg",
+                                      "cornerRadius": 6,
+                                      "stroke": "$border",
+                                      "strokeWidth": 1,
+                                      "padding": [
+                                        4,
+                                        7
+                                      ],
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "R0D7KJ",
+                                          "name": "ChartBlock Component Label Text",
+                                          "fill": "$cyan",
+                                          "content": "ChartBlock",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 9,
+                                          "fontWeight": "normal"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "H8bVU",
+                                      "name": "Category Sales Title",
+                                      "fill": "$text-primary",
+                                      "content": "品类销售额",
+                                      "fontFamily": "$font-heading",
+                                      "fontSize": 12,
+                                      "fontWeight": "650"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "K1CGV",
+                                  "name": "Category Sales Period",
+                                  "fill": "$text-muted",
+                                  "content": "2026 财年",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MYJxK",
+                              "name": "Category Sales Plot",
+                              "width": "fill_container",
+                              "height": 96,
+                              "fill": "$code-bg",
+                              "cornerRadius": 8,
+                              "gap": 8,
+                              "padding": [
+                                8,
+                                4,
+                                0,
+                                4
+                              ],
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": [
+                                    5,
+                                    5,
+                                    1,
+                                    1
+                                  ],
+                                  "id": "LtgNQ",
+                                  "name": "Electronics Category Bar",
+                                  "fill": "$purple",
+                                  "width": "fill_container",
+                                  "height": 76
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": [
+                                    5,
+                                    5,
+                                    1,
+                                    1
+                                  ],
+                                  "id": "Cz8oS",
+                                  "name": "Home Category Bar",
+                                  "fill": "$cyan",
+                                  "width": "fill_container",
+                                  "height": 55
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": [
+                                    5,
+                                    5,
+                                    1,
+                                    1
+                                  ],
+                                  "id": "SDHmv",
+                                  "name": "Apparel Category Bar",
+                                  "fill": "$purple",
+                                  "width": "fill_container",
+                                  "height": 68
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": [
+                                    5,
+                                    5,
+                                    1,
+                                    1
+                                  ],
+                                  "id": "EKPte",
+                                  "name": "Beauty Category Bar",
+                                  "fill": "$cyan",
+                                  "width": "fill_container",
+                                  "height": 42
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": [
+                                    5,
+                                    5,
+                                    1,
+                                    1
+                                  ],
+                                  "id": "qQORL",
+                                  "name": "Sports Category Bar",
+                                  "fill": "$purple",
+                                  "width": "fill_container",
+                                  "height": 60
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "a2NJTs",
+                              "name": "Category Sales Labels",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Cvs0U",
+                                  "name": "Elec Label",
+                                  "fill": "$text-muted",
+                                  "content": "电子",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "TRgLg",
+                                  "name": "Home Label",
+                                  "fill": "$text-muted",
+                                  "content": "家居",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "urLbc",
+                                  "name": "App Label",
+                                  "fill": "$text-muted",
+                                  "content": "服饰",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DOlrJ",
+                                  "name": "Beauty Label",
+                                  "fill": "$text-muted",
+                                  "content": "美妆",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "rx7RT",
+                                  "name": "Sport Label",
+                                  "fill": "$text-muted",
+                                  "content": "运动",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B55Ze",
+                          "name": "Region Sales Chart Card",
+                          "width": 178,
+                          "height": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 12,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "HI2lG",
+                              "name": "Region Sales Titles",
+                              "layout": "vertical",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "rLUlP",
+                                  "name": "ChartBlock Component Label",
+                                  "fill": "$code-bg",
+                                  "cornerRadius": 6,
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    4,
+                                    7
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "i1wdm",
+                                      "name": "ChartBlock Component Label Text",
+                                      "fill": "$cyan",
+                                      "content": "ChartBlock",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "snovO",
+                                  "name": "Region Sales Title",
+                                  "fill": "$text-primary",
+                                  "content": "区域销售额",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 12,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "oEHWZ",
+                              "name": "Region Sales Body",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "E1EvzP",
+                                  "name": "Region Sales Donut",
+                                  "width": 86,
+                                  "height": 86,
+                                  "layout": "none",
+                                  "children": [
+                                    {
+                                      "type": "ellipse",
+                                      "id": "xldxU",
+                                      "x": 5,
+                                      "y": 5,
+                                      "name": "East Region Segment",
+                                      "innerRadius": 0.62,
+                                      "sweepAngle": 145,
+                                      "fill": "$green",
+                                      "width": 76,
+                                      "height": 76
+                                    },
+                                    {
+                                      "type": "ellipse",
+                                      "id": "PPTLf",
+                                      "x": 5,
+                                      "y": 5,
+                                      "name": "South Region Segment",
+                                      "innerRadius": 0.62,
+                                      "startAngle": 145,
+                                      "sweepAngle": 110,
+                                      "fill": "$amber",
+                                      "width": 76,
+                                      "height": 76
+                                    },
+                                    {
+                                      "type": "ellipse",
+                                      "id": "VewOD",
+                                      "x": 5,
+                                      "y": 5,
+                                      "name": "North Region Segment",
+                                      "innerRadius": 0.62,
+                                      "startAngle": 255,
+                                      "sweepAngle": 105,
+                                      "fill": "$purple",
+                                      "width": 76,
+                                      "height": 76
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "jHe30",
+                                  "name": "Region Sales Legend",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 7,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Zm5wL",
+                                      "name": "East 40% Legend",
+                                      "gap": 6,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "ellipse",
+                                          "id": "FUUir",
+                                          "name": "East 40% Dot",
+                                          "fill": "$green",
+                                          "width": 6,
+                                          "height": 6
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "wUBGQ",
+                                          "name": "East 40% Text",
+                                          "fill": "$text-secondary",
+                                          "content": "华东 40%",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 8,
+                                          "fontWeight": "normal"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "tQolf",
+                                      "name": "South 31% Legend",
+                                      "gap": 6,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "ellipse",
+                                          "id": "uFxYN",
+                                          "name": "South 31% Dot",
+                                          "fill": "$amber",
+                                          "width": 6,
+                                          "height": 6
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "T9yCG",
+                                          "name": "South 31% Text",
+                                          "fill": "$text-secondary",
+                                          "content": "华南 31%",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 8,
+                                          "fontWeight": "normal"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "m5TLdh",
+                                      "name": "North 29% Legend",
+                                      "gap": 6,
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "ellipse",
+                                          "id": "h1uhS",
+                                          "name": "North 29% Dot",
+                                          "fill": "$purple",
+                                          "width": 6,
+                                          "height": 6
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "o5yhJ",
+                                          "name": "North 29% Text",
+                                          "fill": "$text-secondary",
+                                          "content": "华北 29%",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 8,
+                                          "fontWeight": "normal"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o71T3",
+                      "name": "AI Insights Card",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 12,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 9,
+                      "padding": 13,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "oo9lj",
+                          "name": "AI Insights Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "JG21c",
+                              "name": "AI Insights Titles",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "M0xYS",
+                                  "name": "InsightBlock Component Label",
+                                  "fill": "$code-bg",
+                                  "cornerRadius": 6,
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    4,
+                                    7
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "YbarP",
+                                      "name": "InsightBlock Component Label Text",
+                                      "fill": "$cyan",
+                                      "content": "InsightBlock",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Hld8w",
+                                  "name": "AI Insights Title",
+                                  "fill": "$text-primary",
+                                  "content": "AI 洞察",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 13,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon",
+                              "id": "h2lDE",
+                              "name": "AI Insights Icon",
+                              "width": 15,
+                              "height": 15,
+                              "icon": "sparkles",
+                              "library": "lucide",
+                              "fill": "$cyan"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qG49M",
+                          "name": "Electronics leads revenue and grew 18% month over month. Insight",
+                          "width": "fill_container",
+                          "gap": 9,
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "VNpem",
+                              "name": "Electronics leads revenue and grew 18% month over month. Dot",
+                              "fill": "#60A5FA",
+                              "width": 6,
+                              "height": 6
+                            },
+                            {
+                              "type": "text",
+                              "id": "lCJSS",
+                              "name": "Electronics leads revenue and grew 18% month over month. Text",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "电子产品销售额领先，环比增长 18%。",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TPceB",
+                          "name": "East region contributes 40% of total sales. Insight",
+                          "width": "fill_container",
+                          "gap": 9,
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "cKz8k",
+                              "name": "East region contributes 40% of total sales. Dot",
+                              "fill": "#34D399",
+                              "width": 6,
+                              "height": 6
+                            },
+                            {
+                              "type": "text",
+                              "id": "uM9Rh",
+                              "name": "East region contributes 40% of total sales. Text",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "华东区域贡献了总销售额的 40%。",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "j8KC4",
+                          "name": "Profit margin softened in Apparel; review discount depth. Insight",
+                          "width": "fill_container",
+                          "gap": 9,
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "URZaf",
+                              "name": "Profit margin softened in Apparel; review discount depth. Dot",
+                              "fill": "#FBBF24",
+                              "width": 6,
+                              "height": 6
+                            },
+                            {
+                              "type": "text",
+                              "id": "pWPIA",
+                              "name": "Profit margin softened in Apparel; review discount depth. Text",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "服饰品类利润率有所下降，建议检查折扣力度。",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mc8zP",
+                      "name": "Current Run Status Bar",
+                      "width": "fill_container",
+                      "height": 34,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yhsp1",
+                          "name": "Current Run ID",
+                          "fill": "$text-secondary",
+                          "content": "运行 ID  AIBI-0241",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R2aTFg",
+                          "name": "Current Runtime",
+                          "fill": "$success",
+                          "content": "运行状态  已完成",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "650"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ca40B",
+                          "name": "Current Output",
+                          "fill": "$cyan",
+                          "content": "输出  7 个 A2UI 区块",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "page-bg": {
+      "type": "color",
+      "value": "#F8FAFC"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "elevated": {
+      "type": "color",
+      "value": "#F1F5F9"
+    },
+    "border": {
+      "type": "color",
+      "value": "#E2E8F0"
+    },
+    "primary": {
+      "type": "color",
+      "value": "#4F46E5"
+    },
+    "cyan": {
+      "type": "color",
+      "value": "#0891B2"
+    },
+    "success": {
+      "type": "color",
+      "value": "#059669"
+    },
+    "warning": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "error": {
+      "type": "color",
+      "value": "#DC2626"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#0F172A"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#475569"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#64748B"
+    },
+    "code-bg": {
+      "type": "color",
+      "value": "#EEF2F7"
+    },
+    "blue": {
+      "type": "color",
+      "value": "#2563EB"
+    },
+    "purple": {
+      "type": "color",
+      "value": "#7C3AED"
+    },
+    "green": {
+      "type": "color",
+      "value": "#059669"
+    },
+    "amber": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "font-ui": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "Geist Mono"
+    },
+    "red": {
+      "type": "color",
+      "value": "#DC2626"
+    }
+  },
+  "fileToken": "7717880a-d326-401c-b965-39cc6a72a633"
+}

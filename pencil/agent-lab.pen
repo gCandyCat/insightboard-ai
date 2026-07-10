@@ -1,0 +1,2837 @@
+{
+  "version": "2.14",
+  "children": [
+    {
+      "type": "frame",
+      "id": "l1K5t",
+      "x": 0,
+      "y": 0,
+      "name": "Agent Lab Page",
+      "clip": true,
+      "width": 1440,
+      "height": 1100,
+      "fill": "#F8FAFC",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "K4JQe",
+          "name": "Global Header",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#FFFFFFF2",
+          "stroke": "#E2E8F0",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "padding": [
+            0,
+            32
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Z7z8Jy",
+              "name": "Product Identity",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NdMDQ",
+                  "name": "Product Name",
+                  "fill": "$text-primary",
+                  "content": "InsightBoard AI Agent Lab",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 19,
+                  "fontWeight": "650"
+                },
+                {
+                  "type": "text",
+                  "id": "JeDwD",
+                  "name": "Product Subtitle",
+                  "fill": "$text-secondary",
+                  "content": "Agentic BI 学习工作台",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ijQBh",
+              "name": "Header Actions",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "H2YtqX",
+                  "name": "Run Demo Button",
+                  "height": 36,
+                  "fill": "#4F46E5",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#4F46E529",
+                    "offset": {
+                      "x": 0,
+                      "y": 6
+                    },
+                    "blur": 14
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "L6ffAa",
+                      "name": "Run Demo Button Label",
+                      "fill": "#FFFFFF",
+                      "content": "运行演示",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C2Sx2",
+                  "name": "View Docs Button",
+                  "height": 36,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B14",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 10
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vUqKp",
+                      "name": "View Docs Button Label",
+                      "fill": "#0F172A",
+                      "content": "查看文档",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "u4Bd7",
+                  "name": "GitHub Button",
+                  "height": 36,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B14",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 10
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "q3umj3",
+                      "name": "GitHub Button Label",
+                      "fill": "#0F172A",
+                      "content": "GitHub",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "SRNhq",
+          "name": "Primary Navigation",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#F8FAFCF2",
+          "stroke": "#E2E8F0",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 8,
+          "padding": [
+            0,
+            32
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "h0Htq",
+              "name": "Workspace Navigation",
+              "height": 36,
+              "fill": "#FFFFFF00",
+              "cornerRadius": 10,
+              "stroke": "#FFFFFF00",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "AUUZI",
+                  "name": "Workspace Navigation Label",
+                  "fill": "#475569",
+                  "content": "工作台",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oOCQQ",
+              "name": "Agent Lab Navigation",
+              "height": 36,
+              "fill": "#EEF2FF",
+              "cornerRadius": 10,
+              "stroke": "#C7D2FE",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SmXPD",
+                  "name": "Agent Lab Navigation Label",
+                  "fill": "#3730A3",
+                  "content": "Agent 实验室",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "650"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XkrIp",
+              "name": "Docs Notes Navigation",
+              "height": 36,
+              "fill": "#FFFFFF00",
+              "cornerRadius": 10,
+              "stroke": "#FFFFFF00",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SSWtu",
+                  "name": "Docs Notes Navigation Label",
+                  "fill": "#475569",
+                  "content": "文档笔记",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ipCi6",
+          "name": "Agent Lab Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            24,
+            32,
+            32,
+            32
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "J8pFV",
+              "name": "Current Run Overview",
+              "width": "fill_container",
+              "height": 58,
+              "fill": "#FFFFFF",
+              "cornerRadius": 14,
+              "stroke": "#E2E8F0",
+              "strokeWidth": 1,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#64748B1F",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 28
+              },
+              "padding": [
+                0,
+                18
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "thy0V",
+                  "name": "Run Overview Identity",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k3dX3",
+                      "name": "Run Overview Icon Container",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "#6366F124",
+                      "cornerRadius": 9,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "PuoX2",
+                          "name": "Run Overview Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "activity",
+                          "library": "lucide",
+                          "fill": "$primary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NhVBD",
+                      "name": "Run Overview Text",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rRXKM",
+                          "name": "Run Identifier",
+                          "fill": "$text-primary",
+                          "content": "运行 #AIBI-0241",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 12,
+                          "fontWeight": "650"
+                        },
+                        {
+                          "type": "text",
+                          "id": "I667io",
+                          "name": "Run Description",
+                          "fill": "$text-secondary",
+                          "content": "管理层电商仪表盘生成",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OC3M2",
+                  "name": "Run Overview Metrics",
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N7glH",
+                      "name": "Status Run Metric",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cz0YV",
+                          "name": "Status Run Metric Label",
+                          "fill": "$text-muted",
+                          "content": "状态",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YR1YV",
+                          "name": "Status Run Metric Value",
+                          "fill": "$success",
+                          "content": "已完成",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 11,
+                          "fontWeight": "650"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jddlT",
+                      "name": "Duration Run Metric",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "aixZT",
+                          "name": "Duration Run Metric Label",
+                          "fill": "$text-muted",
+                          "content": "耗时",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ggD1M",
+                          "name": "Duration Run Metric Value",
+                          "fill": "$text-primary",
+                          "content": "3.8 秒",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 11,
+                          "fontWeight": "650"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n3BAWl",
+                      "name": "Skills Run Metric",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "H7T8yb",
+                          "name": "Skills Run Metric Label",
+                          "fill": "$text-muted",
+                          "content": "技能",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "duJOt",
+                          "name": "Skills Run Metric Value",
+                          "fill": "$cyan",
+                          "content": "调用 4 项",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 11,
+                          "fontWeight": "650"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MauQe",
+                      "name": "Output Run Metric",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FqB08",
+                          "name": "Output Run Metric Label",
+                          "fill": "$text-muted",
+                          "content": "输出",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MlS7K",
+                          "name": "Output Run Metric Value",
+                          "fill": "$purple",
+                          "content": "7 个区块",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 11,
+                          "fontWeight": "650"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kwT0E",
+              "name": "Agent Lab Panels",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AKRrn",
+                  "name": "Prompt Viewer Column",
+                  "width": 330,
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iSJ7T",
+                      "name": "Prompt Viewer Card",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 16,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#64748B1A",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fpUky",
+                          "name": "PromptViewer Component Label",
+                          "fill": "$code-bg",
+                          "cornerRadius": 6,
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "padding": [
+                            5,
+                            8
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ck5kd",
+                              "name": "PromptViewer Component Label Text",
+                              "fill": "$cyan",
+                              "content": "PromptViewer",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "Bw3E5",
+                          "name": "Prompt Viewer Title",
+                          "fill": "$text-primary",
+                          "content": "Prompt 查看器",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 17,
+                          "fontWeight": "650"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ENYBi",
+                          "name": "Prompt Viewer Description",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "本次运行发送给 BI Agent 的编译输入。",
+                          "lineHeight": 1.45,
+                          "fontFamily": "$font-ui",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F9fhk",
+                          "name": "System Prompt Prompt Section",
+                          "width": "fill_container",
+                          "height": 142,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 11,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 13,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "xtAV1",
+                              "name": "System Prompt Prompt Header",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "jdNLd",
+                                  "name": "System Prompt Prompt Title",
+                                  "fill": "#0F172A",
+                                  "content": "系统 Prompt",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 12,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "BVzvH",
+                                  "name": "System Prompt Prompt Badge",
+                                  "fill": "#EEF2FF",
+                                  "cornerRadius": 6,
+                                  "stroke": "#C7D2FE",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    4,
+                                    7
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "T8PBxK",
+                                      "name": "System Prompt Prompt Badge Text",
+                                      "fill": "#3730A3",
+                                      "content": "系统",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "650"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "S1P24l",
+                              "name": "System Prompt Prompt Content",
+                              "fill": "#334155",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "你是 BI 分析 Agent。\n返回结构化 dashboardPlan。\n不得生成可执行的图表代码。",
+                              "lineHeight": 1.55,
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YxjF8",
+                          "name": "User Prompt Prompt Section",
+                          "width": "fill_container",
+                          "height": 114,
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 11,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 13,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "K3OYMv",
+                              "name": "User Prompt Prompt Header",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hfby1",
+                                  "name": "User Prompt Prompt Title",
+                                  "fill": "#0F172A",
+                                  "content": "用户 Prompt",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 12,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "wiuAH",
+                                  "name": "User Prompt Prompt Badge",
+                                  "fill": "#EEF2FF",
+                                  "cornerRadius": 6,
+                                  "stroke": "#C7D2FE",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    4,
+                                    7
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "YNXxg",
+                                      "name": "User Prompt Prompt Badge Text",
+                                      "fill": "#3730A3",
+                                      "content": "用户",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "650"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "PefZQ",
+                              "name": "User Prompt Prompt Content",
+                              "fill": "#334155",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "帮我分析这份电商销售数据，生成一个管理层仪表盘",
+                              "lineHeight": 1.55,
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U2zik4",
+                          "name": "Prompt Context Section",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 11,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 13,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZlBks",
+                              "name": "Prompt Context Title",
+                              "fill": "#0F172A",
+                              "content": "注入上下文",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 12,
+                              "fontWeight": "650"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "YALn7",
+                              "name": "User profile Context Row",
+                              "width": "fill_container",
+                              "height": 32,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 8,
+                              "stroke": "#E2E8F0",
+                              "padding": [
+                                0,
+                                9
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "sO9wr",
+                                  "name": "User profile Context Label",
+                                  "fill": "#334155",
+                                  "content": "用户画像",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "i4vLZ",
+                                  "name": "User profile Context Value",
+                                  "fill": "#475569",
+                                  "content": "创始人 · 简洁",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Nmg4O",
+                              "name": "Dataset schema Context Row",
+                              "width": "fill_container",
+                              "height": 32,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 8,
+                              "stroke": "#E2E8F0",
+                              "padding": [
+                                0,
+                                9
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "bQKvg",
+                                  "name": "Dataset schema Context Label",
+                                  "fill": "#334155",
+                                  "content": "数据集结构",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "n4qCzX",
+                                  "name": "Dataset schema Context Value",
+                                  "fill": "#475569",
+                                  "content": "7 个字段",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fWUb8",
+                              "name": "Available skills Context Row",
+                              "width": "fill_container",
+                              "height": 32,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 8,
+                              "stroke": "#E2E8F0",
+                              "padding": [
+                                0,
+                                9
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cZ7yk",
+                                  "name": "Available skills Context Label",
+                                  "fill": "#334155",
+                                  "content": "可用技能",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "wOo0Z",
+                                  "name": "Available skills Context Value",
+                                  "fill": "#475569",
+                                  "content": "4 项就绪",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vuhNu",
+                          "name": "Prompt Security Note",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 10,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "gap": 9,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "h8Qpp6",
+                              "name": "Prompt Security Icon",
+                              "width": 14,
+                              "height": 14,
+                              "icon": "shield-check",
+                              "library": "lucide",
+                              "fill": "$warning"
+                            },
+                            {
+                              "type": "text",
+                              "id": "v70Ps",
+                              "name": "Prompt Security Text",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "完整 Prompt 仅用于开发环境，不会包含在生产响应中。",
+                              "lineHeight": 1.45,
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tZycv",
+                  "name": "Trace Viewer Column",
+                  "width": 500,
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ICQLb",
+                      "name": "ReAct Trace Card",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 16,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#64748B1A",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 18,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "so01T",
+                          "name": "ReAct Trace Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "pk6ov",
+                              "name": "ReAct Trace Titles",
+                              "layout": "vertical",
+                              "gap": 5,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "t7Q9uV",
+                                  "name": "TraceViewer Component Label",
+                                  "fill": "$code-bg",
+                                  "cornerRadius": 6,
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    5,
+                                    8
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "C5oL1",
+                                      "name": "TraceViewer Component Label Text",
+                                      "fill": "$cyan",
+                                      "content": "TraceViewer",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 10,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "QhCEN",
+                                  "name": "ReAct Trace Title",
+                                  "fill": "$text-primary",
+                                  "content": "ReAct 轨迹",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 17,
+                                  "fontWeight": "650"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "RMhZ5",
+                                  "name": "ReAct Trace Description",
+                                  "fill": "$text-secondary",
+                                  "content": "可观察动作与简明理由",
+                                  "fontFamily": "$font-ui",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FDHHv",
+                              "name": "Trace Completed Badge",
+                              "fill": "#10B98118",
+                              "cornerRadius": 8,
+                              "stroke": "#10B98155",
+                              "strokeWidth": 1,
+                              "gap": 6,
+                              "padding": [
+                                6,
+                                9
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "zROVr",
+                                  "name": "Trace Completed Dot",
+                                  "fill": "$success",
+                                  "width": 7,
+                                  "height": 7
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "wmY4s",
+                                  "name": "Trace Completed Text",
+                                  "fill": "$success",
+                                  "content": "已完成",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HjPge",
+                          "name": "Trace Event List",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kL6P7",
+                              "name": "01 agent_started Trace Event",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "P6WZN",
+                                  "name": "01 Trace Track",
+                                  "width": 28,
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "zUwTc",
+                                      "name": "01 Trace Index",
+                                      "width": 24,
+                                      "height": 24,
+                                      "fill": "#94A3B820",
+                                      "cornerRadius": 12,
+                                      "stroke": "#94A3B866",
+                                      "strokeWidth": 1,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "iwUP9",
+                                          "name": "01 Trace Index Text",
+                                          "fill": "#94A3B8",
+                                          "content": "01",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "EcLbr",
+                                      "name": "01 Trace Connector",
+                                      "fill": "#CBD5E1",
+                                      "width": 1,
+                                      "height": 70
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "e4Ew5",
+                                  "name": "agent_started Trace Body",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 7,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "YIAfv",
+                                      "name": "agent_started Trace Title Row",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "liqlV",
+                                          "name": "agent_started Trace Event Name",
+                                          "fill": "#0F172A",
+                                          "content": "agent_started",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 11,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "XRdME",
+                                          "name": "agent_started Trace Kind Badge",
+                                          "fill": "#EEF2FF",
+                                          "cornerRadius": 6,
+                                          "stroke": "#E2E8F0",
+                                          "strokeWidth": 1,
+                                          "padding": [
+                                            4,
+                                            7
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "y29GI",
+                                              "name": "agent_started Trace Kind Text",
+                                              "fill": "#3730A3",
+                                              "content": "事件",
+                                              "fontFamily": "$font-mono",
+                                              "fontSize": 8,
+                                              "fontWeight": "normal"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "T7mV5",
+                                      "name": "agent_started Trace Summary",
+                                      "fill": "#334155",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "初始化用户画像、数据集结构与 Skill 注册表。",
+                                      "lineHeight": 1.45,
+                                      "fontFamily": "$font-ui",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "y74AJ6",
+                                      "name": "agent_started Trace Metadata",
+                                      "fill": "#64748B",
+                                      "content": "+0ms · 运行时",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "A38nx",
+                              "name": "02 thinking Trace Event",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "QzaNF",
+                                  "name": "02 Trace Track",
+                                  "width": 28,
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "EHzKy",
+                                      "name": "02 Trace Index",
+                                      "width": 24,
+                                      "height": 24,
+                                      "fill": "#A78BFA20",
+                                      "cornerRadius": 12,
+                                      "stroke": "#A78BFA66",
+                                      "strokeWidth": 1,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "VEiaC",
+                                          "name": "02 Trace Index Text",
+                                          "fill": "#A78BFA",
+                                          "content": "02",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "H4hiBO",
+                                      "name": "02 Trace Connector",
+                                      "fill": "#CBD5E1",
+                                      "width": 1,
+                                      "height": 70
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "L4p1m",
+                                  "name": "thinking Trace Body",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 7,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "dUJrY",
+                                      "name": "thinking Trace Title Row",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "z09Nuw",
+                                          "name": "thinking Trace Event Name",
+                                          "fill": "#0F172A",
+                                          "content": "thinking",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 11,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "PQaWS",
+                                          "name": "thinking Trace Kind Badge",
+                                          "fill": "#EEF2FF",
+                                          "cornerRadius": 6,
+                                          "stroke": "#E2E8F0",
+                                          "strokeWidth": 1,
+                                          "padding": [
+                                            4,
+                                            7
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "ryllk",
+                                              "name": "thinking Trace Kind Text",
+                                              "fill": "#3730A3",
+                                              "content": "计划",
+                                              "fontFamily": "$font-mono",
+                                              "fontSize": 8,
+                                              "fontWeight": "normal"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "I8yhGH",
+                                      "name": "thinking Trace Summary",
+                                      "fill": "#334155",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "选择聚焦销售额、利润和订单的管理层概览。",
+                                      "lineHeight": 1.45,
+                                      "fontFamily": "$font-ui",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "o5l40",
+                                      "name": "thinking Trace Metadata",
+                                      "fill": "#64748B",
+                                      "content": "+126ms · 理由",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "dpNHv",
+                              "name": "03 schemaSkill Trace Event",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "cibfr",
+                                  "name": "03 Trace Track",
+                                  "width": 28,
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "j076F",
+                                      "name": "03 Trace Index",
+                                      "width": 24,
+                                      "height": 24,
+                                      "fill": "#22D3EE20",
+                                      "cornerRadius": 12,
+                                      "stroke": "#22D3EE66",
+                                      "strokeWidth": 1,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "u4gxWS",
+                                          "name": "03 Trace Index Text",
+                                          "fill": "#22D3EE",
+                                          "content": "03",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "DNO2r",
+                                      "name": "03 Trace Connector",
+                                      "fill": "#CBD5E1",
+                                      "width": 1,
+                                      "height": 70
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "XG4uM",
+                                  "name": "schemaSkill Trace Body",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 7,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "afDlk",
+                                      "name": "schemaSkill Trace Title Row",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "LE7vR",
+                                          "name": "schemaSkill Trace Event Name",
+                                          "fill": "#0F172A",
+                                          "content": "schemaSkill",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 11,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "vcJAT",
+                                          "name": "schemaSkill Trace Kind Badge",
+                                          "fill": "#EEF2FF",
+                                          "cornerRadius": 6,
+                                          "stroke": "#E2E8F0",
+                                          "strokeWidth": 1,
+                                          "padding": [
+                                            4,
+                                            7
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "n6z1dq",
+                                              "name": "schemaSkill Trace Kind Text",
+                                              "fill": "#3730A3",
+                                              "content": "工具调用",
+                                              "fontFamily": "$font-mono",
+                                              "fontSize": 8,
+                                              "fontWeight": "normal"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Bc4fx",
+                                      "name": "schemaSkill Trace Summary",
+                                      "fill": "#334155",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "在规划聚合前检查可用字段。",
+                                      "lineHeight": 1.45,
+                                      "fontFamily": "$font-ui",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "X3DGwC",
+                                      "name": "schemaSkill Trace Metadata",
+                                      "fill": "#64748B",
+                                      "content": "+412ms · 工具调用",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "NWINW",
+                              "name": "04 tool_result Trace Event",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ucXc4",
+                                  "name": "04 Trace Track",
+                                  "width": 28,
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "P0Zza",
+                                      "name": "04 Trace Index",
+                                      "width": 24,
+                                      "height": 24,
+                                      "fill": "#60A5FA20",
+                                      "cornerRadius": 12,
+                                      "stroke": "#60A5FA66",
+                                      "strokeWidth": 1,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "d0qj9",
+                                          "name": "04 Trace Index Text",
+                                          "fill": "#60A5FA",
+                                          "content": "04",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "nVm12",
+                                      "name": "04 Trace Connector",
+                                      "fill": "#CBD5E1",
+                                      "width": 1,
+                                      "height": 70
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Zu6RB",
+                                  "name": "tool_result Trace Body",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 7,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "j3gMdb",
+                                      "name": "tool_result Trace Title Row",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "I5jnC",
+                                          "name": "tool_result Trace Event Name",
+                                          "fill": "#0F172A",
+                                          "content": "tool_result",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 11,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "ByShJ",
+                                          "name": "tool_result Trace Kind Badge",
+                                          "fill": "#EEF2FF",
+                                          "cornerRadius": 6,
+                                          "stroke": "#E2E8F0",
+                                          "strokeWidth": 1,
+                                          "padding": [
+                                            4,
+                                            7
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "lZpED",
+                                              "name": "tool_result Trace Kind Text",
+                                              "fill": "#3730A3",
+                                              "content": "观察",
+                                              "fontFamily": "$font-mono",
+                                              "fontSize": 8,
+                                              "fontWeight": "normal"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "XZZCG",
+                                      "name": "tool_result Trace Summary",
+                                      "fill": "#334155",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "Schema 有效：共 7 个字段；sales、profit、quantity 为数值类型。",
+                                      "lineHeight": 1.45,
+                                      "fontFamily": "$font-ui",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "i13MJE",
+                                      "name": "tool_result Trace Metadata",
+                                      "fill": "#64748B",
+                                      "content": "+690ms · 观察",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "BQwVu",
+                              "name": "05 dashboardSkill Trace Event",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "v65l6",
+                                  "name": "05 Trace Track",
+                                  "width": 28,
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "kS4Mi",
+                                      "name": "05 Trace Index",
+                                      "width": 24,
+                                      "height": 24,
+                                      "fill": "#22D3EE20",
+                                      "cornerRadius": 12,
+                                      "stroke": "#22D3EE66",
+                                      "strokeWidth": 1,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "Vvq3q",
+                                          "name": "05 Trace Index Text",
+                                          "fill": "#22D3EE",
+                                          "content": "05",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "ipH9E",
+                                      "name": "05 Trace Connector",
+                                      "fill": "#CBD5E1",
+                                      "width": 1,
+                                      "height": 70
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ALarm",
+                                  "name": "dashboardSkill Trace Body",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 7,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "u3ojE",
+                                      "name": "dashboardSkill Trace Title Row",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "MJ1kw",
+                                          "name": "dashboardSkill Trace Event Name",
+                                          "fill": "#0F172A",
+                                          "content": "dashboardSkill",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 11,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "YDwf1",
+                                          "name": "dashboardSkill Trace Kind Badge",
+                                          "fill": "#EEF2FF",
+                                          "cornerRadius": 6,
+                                          "stroke": "#E2E8F0",
+                                          "strokeWidth": 1,
+                                          "padding": [
+                                            4,
+                                            7
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "y1zbev",
+                                              "name": "dashboardSkill Trace Kind Text",
+                                              "fill": "#3730A3",
+                                              "content": "工具调用",
+                                              "fontFamily": "$font-mono",
+                                              "fontSize": 8,
+                                              "fontWeight": "normal"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "U5ia6",
+                                      "name": "dashboardSkill Trace Summary",
+                                      "fill": "#334155",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "创建类型化 KPI、图表和洞察区块。",
+                                      "lineHeight": 1.45,
+                                      "fontFamily": "$font-ui",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "cP0d3",
+                                      "name": "dashboardSkill Trace Metadata",
+                                      "fill": "#64748B",
+                                      "content": "+1.4s · 工具调用",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "k2zUP",
+                              "name": "06 dashboard_ready Trace Event",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Jyhp5",
+                                  "name": "06 Trace Track",
+                                  "width": 28,
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "IFGQY",
+                                      "name": "06 Trace Index",
+                                      "width": 24,
+                                      "height": 24,
+                                      "fill": "#10B98120",
+                                      "cornerRadius": 12,
+                                      "stroke": "#10B98166",
+                                      "strokeWidth": 1,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "ByjYl",
+                                          "name": "06 Trace Index Text",
+                                          "fill": "#10B981",
+                                          "content": "06",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 9,
+                                          "fontWeight": "700"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "a7yexr",
+                                  "name": "dashboard_ready Trace Body",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 7,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    12,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "KUBiQ",
+                                      "name": "dashboard_ready Trace Title Row",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "h6sDnU",
+                                          "name": "dashboard_ready Trace Event Name",
+                                          "fill": "#0F172A",
+                                          "content": "dashboard_ready",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 11,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "IhLmw",
+                                          "name": "dashboard_ready Trace Kind Badge",
+                                          "fill": "#EEF2FF",
+                                          "cornerRadius": 6,
+                                          "stroke": "#E2E8F0",
+                                          "strokeWidth": 1,
+                                          "padding": [
+                                            4,
+                                            7
+                                          ],
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "F5llv",
+                                              "name": "dashboard_ready Trace Kind Text",
+                                              "fill": "#3730A3",
+                                              "content": "输出",
+                                              "fontFamily": "$font-mono",
+                                              "fontSize": 8,
+                                              "fontWeight": "normal"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "UV7Ex",
+                                      "name": "dashboard_ready Trace Summary",
+                                      "fill": "#334155",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "验证通过，已输出 7 个受控 A2UI 区块。",
+                                      "lineHeight": 1.45,
+                                      "fontFamily": "$font-ui",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "QAyb0",
+                                      "name": "dashboard_ready Trace Metadata",
+                                      "fill": "#64748B",
+                                      "content": "+3.8s · 已完成",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 8,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U2NbiP",
+                          "name": "Trace Privacy Footer",
+                          "width": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 9,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "gap": 8,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "RDDsB",
+                              "name": "Trace Privacy Icon",
+                              "width": 13,
+                              "height": 13,
+                              "icon": "eye",
+                              "library": "lucide",
+                              "fill": "$cyan"
+                            },
+                            {
+                              "type": "text",
+                              "id": "sdgAu",
+                              "name": "Trace Privacy Text",
+                              "fill": "$text-secondary",
+                              "content": "仅显示动作摘要，不展示私有思维链。",
+                              "fontFamily": "$font-ui",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WqA8s",
+                  "name": "Inspector Column",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zstzz",
+                      "name": "Tool Calls Card",
+                      "width": "fill_container",
+                      "height": 280,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 16,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#64748B1A",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "layout": "vertical",
+                      "gap": 11,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PzMCN",
+                          "name": "Tool Calls Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "DdA5A",
+                              "name": "Tool Calls Titles",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "q9J2d",
+                                  "name": "ToolCallViewer Component Label",
+                                  "fill": "$code-bg",
+                                  "cornerRadius": 6,
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    5,
+                                    8
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "mkMwc",
+                                      "name": "ToolCallViewer Component Label Text",
+                                      "fill": "$cyan",
+                                      "content": "ToolCallViewer",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "UWaI9",
+                                  "name": "Tool Calls Title",
+                                  "fill": "$text-primary",
+                                  "content": "工具调用",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 15,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ujrZw",
+                              "name": "Tool Calls Count",
+                              "fill": "$cyan",
+                              "content": "3 次调用",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qmPtz",
+                          "name": "Tool Call List",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "A9D1M",
+                              "name": "schemaSkill Tool Call",
+                              "width": "fill_container",
+                              "height": 57,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 9,
+                              "stroke": "#E2E8F0",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                11
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "WOOSW",
+                                  "name": "schemaSkill Tool Identity",
+                                  "gap": 9,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "ellipse",
+                                      "id": "k1KR1T",
+                                      "name": "schemaSkill Tool Dot",
+                                      "fill": "$cyan",
+                                      "width": 7,
+                                      "height": 7
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "e5T5mi",
+                                      "name": "schemaSkill Tool Text",
+                                      "layout": "vertical",
+                                      "gap": 3,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "Fa13a",
+                                          "name": "schemaSkill Tool Name",
+                                          "fill": "#0F172A",
+                                          "content": "schemaSkill",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 10,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "OYvqk",
+                                          "name": "schemaSkill Tool Result",
+                                          "fill": "#475569",
+                                          "content": "7 个字段 · 有效",
+                                          "fontFamily": "$font-ui",
+                                          "fontSize": 9,
+                                          "fontWeight": "normal"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "q1bRkj",
+                                  "name": "schemaSkill Tool Duration",
+                                  "fill": "#475569",
+                                  "content": "278ms",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "kB7M1",
+                              "name": "dashboardSkill Tool Call",
+                              "width": "fill_container",
+                              "height": 57,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 9,
+                              "stroke": "#E2E8F0",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                11
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "T7yjUc",
+                                  "name": "dashboardSkill Tool Identity",
+                                  "gap": 9,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "ellipse",
+                                      "id": "jJAYq",
+                                      "name": "dashboardSkill Tool Dot",
+                                      "fill": "$primary",
+                                      "width": 7,
+                                      "height": 7
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "H3DWlD",
+                                      "name": "dashboardSkill Tool Text",
+                                      "layout": "vertical",
+                                      "gap": 3,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "xp55G",
+                                          "name": "dashboardSkill Tool Name",
+                                          "fill": "#0F172A",
+                                          "content": "dashboardSkill",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 10,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "StBOd",
+                                          "name": "dashboardSkill Tool Result",
+                                          "fill": "#475569",
+                                          "content": "7 个区块 · 有效",
+                                          "fontFamily": "$font-ui",
+                                          "fontSize": 9,
+                                          "fontWeight": "normal"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "o412n",
+                                  "name": "dashboardSkill Tool Duration",
+                                  "fill": "#475569",
+                                  "content": "1.8s",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "LdoAN",
+                              "name": "insightSkill Tool Call",
+                              "width": "fill_container",
+                              "height": 57,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 9,
+                              "stroke": "#E2E8F0",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                11
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "T1GeZ",
+                                  "name": "insightSkill Tool Identity",
+                                  "gap": 9,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "ellipse",
+                                      "id": "t9C6JK",
+                                      "name": "insightSkill Tool Dot",
+                                      "fill": "$success",
+                                      "width": 7,
+                                      "height": 7
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "L5PMYc",
+                                      "name": "insightSkill Tool Text",
+                                      "layout": "vertical",
+                                      "gap": 3,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "HfSSq",
+                                          "name": "insightSkill Tool Name",
+                                          "fill": "#0F172A",
+                                          "content": "insightSkill",
+                                          "fontFamily": "$font-mono",
+                                          "fontSize": 10,
+                                          "fontWeight": "650"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "jSBqw",
+                                          "name": "insightSkill Tool Result",
+                                          "fill": "#475569",
+                                          "content": "3 条洞察 · 有效",
+                                          "fontFamily": "$font-ui",
+                                          "fontSize": 9,
+                                          "fontWeight": "normal"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "dxpUZ",
+                                  "name": "insightSkill Tool Duration",
+                                  "fill": "#475569",
+                                  "content": "642ms",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nBniR",
+                      "name": "AG-UI Events Card",
+                      "width": "fill_container",
+                      "height": 236,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 16,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#64748B1A",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ihbcr",
+                          "name": "AG-UI Events Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "G0O6QH",
+                              "name": "AG-UI Event Titles",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "WMK9P",
+                                  "name": "AGUIEventViewer Component Label",
+                                  "fill": "$code-bg",
+                                  "cornerRadius": 6,
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    5,
+                                    8
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "N58BDN",
+                                      "name": "AGUIEventViewer Component Label Text",
+                                      "fill": "$cyan",
+                                      "content": "AGUIEventViewer",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "JFWgf",
+                                  "name": "AG-UI Events Title",
+                                  "fill": "$text-primary",
+                                  "content": "AG-UI 事件",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 15,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "aV9iC",
+                              "name": "AG-UI Events Count",
+                              "fill": "$text-muted",
+                              "content": "6 个事件",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p7nNI",
+                          "name": "AG-UI Event List",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 3,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "NZj0C",
+                              "name": "RUN_STARTED AG-UI Event",
+                              "width": "fill_container",
+                              "height": 20,
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ClV9B",
+                                  "name": "RUN_STARTED AG-UI Time",
+                                  "fill": "#0891B2",
+                                  "content": "00:00.000",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": 1,
+                                  "id": "A6iEh",
+                                  "name": "RUN_STARTED AG-UI Marker",
+                                  "fill": "#CBD5E1",
+                                  "width": 2,
+                                  "height": 14
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "u13kc5",
+                                  "name": "RUN_STARTED AG-UI Name",
+                                  "fill": "#334155",
+                                  "content": "RUN_STARTED",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "y0CQV",
+                              "name": "TOOL_CALL_STARTED AG-UI Event",
+                              "width": "fill_container",
+                              "height": 20,
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xaIKS",
+                                  "name": "TOOL_CALL_STARTED AG-UI Time",
+                                  "fill": "#0891B2",
+                                  "content": "00:00.412",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": 1,
+                                  "id": "tYuSZ",
+                                  "name": "TOOL_CALL_STARTED AG-UI Marker",
+                                  "fill": "#CBD5E1",
+                                  "width": 2,
+                                  "height": 14
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "MM5MS",
+                                  "name": "TOOL_CALL_STARTED AG-UI Name",
+                                  "fill": "#334155",
+                                  "content": "TOOL_CALL_STARTED",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XdySr",
+                              "name": "TOOL_CALL_FINISHED AG-UI Event",
+                              "width": "fill_container",
+                              "height": 20,
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "URNNz",
+                                  "name": "TOOL_CALL_FINISHED AG-UI Time",
+                                  "fill": "#0891B2",
+                                  "content": "00:00.690",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": 1,
+                                  "id": "sbFnX",
+                                  "name": "TOOL_CALL_FINISHED AG-UI Marker",
+                                  "fill": "#CBD5E1",
+                                  "width": 2,
+                                  "height": 14
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "dUJhF",
+                                  "name": "TOOL_CALL_FINISHED AG-UI Name",
+                                  "fill": "#334155",
+                                  "content": "TOOL_CALL_FINISHED",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "c3qtp",
+                              "name": "TOOL_CALL_STARTED AG-UI Event",
+                              "width": "fill_container",
+                              "height": 20,
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "uwwWH",
+                                  "name": "TOOL_CALL_STARTED AG-UI Time",
+                                  "fill": "#0891B2",
+                                  "content": "00:01.440",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": 1,
+                                  "id": "w2YbU",
+                                  "name": "TOOL_CALL_STARTED AG-UI Marker",
+                                  "fill": "#CBD5E1",
+                                  "width": 2,
+                                  "height": 14
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "PCugj",
+                                  "name": "TOOL_CALL_STARTED AG-UI Name",
+                                  "fill": "#334155",
+                                  "content": "TOOL_CALL_STARTED",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "e8suE",
+                              "name": "STATE_SNAPSHOT AG-UI Event",
+                              "width": "fill_container",
+                              "height": 20,
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ZUO1P",
+                                  "name": "STATE_SNAPSHOT AG-UI Time",
+                                  "fill": "#0891B2",
+                                  "content": "00:03.204",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": 1,
+                                  "id": "b0bTS",
+                                  "name": "STATE_SNAPSHOT AG-UI Marker",
+                                  "fill": "#CBD5E1",
+                                  "width": 2,
+                                  "height": 14
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "oeZfC",
+                                  "name": "STATE_SNAPSHOT AG-UI Name",
+                                  "fill": "#334155",
+                                  "content": "STATE_SNAPSHOT",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "sDYc8",
+                              "name": "RUN_FINISHED AG-UI Event",
+                              "width": "fill_container",
+                              "height": 20,
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kVwA5",
+                                  "name": "RUN_FINISHED AG-UI Time",
+                                  "fill": "#0891B2",
+                                  "content": "00:03.812",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": 1,
+                                  "id": "yvvU6",
+                                  "name": "RUN_FINISHED AG-UI Marker",
+                                  "fill": "#CBD5E1",
+                                  "width": 2,
+                                  "height": 14
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "B2bPO",
+                                  "name": "RUN_FINISHED AG-UI Name",
+                                  "fill": "#334155",
+                                  "content": "RUN_FINISHED",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mHDte",
+                      "name": "A2UI JSON Card",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 16,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#64748B1A",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "C2gAfO",
+                          "name": "A2UI JSON Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "yznOu",
+                              "name": "A2UI JSON Titles",
+                              "layout": "vertical",
+                              "gap": 3,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "zWipb",
+                                  "name": "A2UIJsonViewer Component Label",
+                                  "fill": "$code-bg",
+                                  "cornerRadius": 6,
+                                  "stroke": "$border",
+                                  "strokeWidth": 1,
+                                  "padding": [
+                                    5,
+                                    8
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "fMNMM",
+                                      "name": "A2UIJsonViewer Component Label Text",
+                                      "fill": "$cyan",
+                                      "content": "A2UIJsonViewer",
+                                      "fontFamily": "$font-mono",
+                                      "fontSize": 9,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "jzIQZ",
+                                  "name": "A2UI JSON Title",
+                                  "fill": "$text-primary",
+                                  "content": "A2UI JSON",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 15,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "uUJYu",
+                              "name": "A2UI Valid Badge",
+                              "fill": "#10B98118",
+                              "cornerRadius": 7,
+                              "stroke": "#10B98155",
+                              "strokeWidth": 1,
+                              "padding": [
+                                5,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "v7agTF",
+                                  "name": "A2UI Valid Text",
+                                  "fill": "$success",
+                                  "content": "结构有效",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 8,
+                                  "fontWeight": "650"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DAUyk",
+                          "name": "A2UI JSON Code",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "#F8FAFC",
+                          "cornerRadius": 10,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "padding": 13,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Qgp40",
+                              "name": "A2UI JSON Code Text",
+                              "fill": "#334155",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "{\n  \"type\": \"dashboard\",\n  \"blocks\": [\n    { \"type\": \"kpi\", \"metric\": \"sales\" },\n    { \"type\": \"lineChart\", \"x\": \"order_date\" },\n    { \"type\": \"barChart\", \"groupBy\": \"category\" },\n    { \"type\": \"insights\", \"items\": 3 }\n  ]\n}",
+                              "lineHeight": 1.55,
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "page-bg": {
+      "type": "color",
+      "value": "#F8FAFC"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "elevated": {
+      "type": "color",
+      "value": "#F1F5F9"
+    },
+    "border": {
+      "type": "color",
+      "value": "#E2E8F0"
+    },
+    "primary": {
+      "type": "color",
+      "value": "#4F46E5"
+    },
+    "cyan": {
+      "type": "color",
+      "value": "#0891B2"
+    },
+    "success": {
+      "type": "color",
+      "value": "#059669"
+    },
+    "warning": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "error": {
+      "type": "color",
+      "value": "#DC2626"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#0F172A"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#475569"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#64748B"
+    },
+    "code-bg": {
+      "type": "color",
+      "value": "#EEF2F7"
+    },
+    "purple": {
+      "type": "color",
+      "value": "#7C3AED"
+    },
+    "blue": {
+      "type": "color",
+      "value": "#2563EB"
+    },
+    "font-ui": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "Geist Mono"
+    },
+    "green": {
+      "type": "color",
+      "value": "#059669"
+    },
+    "amber": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "red": {
+      "type": "color",
+      "value": "#DC2626"
+    }
+  },
+  "fileToken": "623a48b0-9730-458e-ab09-c2b6164b8b39"
+}

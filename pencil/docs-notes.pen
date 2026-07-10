@@ -1,0 +1,1455 @@
+{
+  "version": "2.14",
+  "children": [
+    {
+      "type": "frame",
+      "id": "AOSYG",
+      "x": 0,
+      "y": 0,
+      "name": "Docs Notes Page",
+      "clip": true,
+      "width": 1440,
+      "height": 1100,
+      "fill": "#F8FAFC",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "AnYKO",
+          "name": "Global Header",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#FFFFFFF2",
+          "stroke": "#E2E8F0",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "padding": [
+            0,
+            32
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "gZMxk",
+              "name": "Product Identity",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "f579f7",
+                  "name": "Product Name",
+                  "fill": "#0F172A",
+                  "content": "InsightBoard AI Agent Lab",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 19,
+                  "fontWeight": "650"
+                },
+                {
+                  "type": "text",
+                  "id": "Twsly",
+                  "name": "Product Subtitle",
+                  "fill": "#0F172A",
+                  "content": "Agentic BI 学习工作台",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vLSSP",
+              "name": "Header Actions",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z17XN7",
+                  "name": "Run Demo Button",
+                  "height": 36,
+                  "fill": "#4F46E5",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#4F46E529",
+                    "offset": {
+                      "x": 0,
+                      "y": 6
+                    },
+                    "blur": 14
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bweXt",
+                      "name": "Run Demo Button Label",
+                      "fill": "#FFFFFF",
+                      "content": "运行演示",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IZaOk",
+                  "name": "View Docs Button",
+                  "height": 36,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B14",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 10
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yMcps",
+                      "name": "View Docs Button Label",
+                      "fill": "#0F172A",
+                      "content": "查看文档",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P1zjp6",
+                  "name": "GitHub Button",
+                  "height": 36,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#64748B14",
+                    "offset": {
+                      "x": 0,
+                      "y": 4
+                    },
+                    "blur": 10
+                  },
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "c0omK",
+                      "name": "GitHub Button Label",
+                      "fill": "#0F172A",
+                      "content": "GitHub",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nfKR8",
+          "name": "Primary Navigation",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#F8FAFCF2",
+          "stroke": "#E2E8F0",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 8,
+          "padding": [
+            0,
+            32
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "JYvYj",
+              "name": "Workspace Navigation",
+              "height": 36,
+              "fill": "#FFFFFF00",
+              "cornerRadius": 10,
+              "stroke": "#FFFFFF00",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Zihdh",
+                  "name": "Workspace Navigation Label",
+                  "fill": "#475569",
+                  "content": "工作台",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c754UK",
+              "name": "Agent Lab Navigation",
+              "height": 36,
+              "fill": "#FFFFFF00",
+              "cornerRadius": 10,
+              "stroke": "#FFFFFF00",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nTc5x",
+                  "name": "Agent Lab Navigation Label",
+                  "fill": "#475569",
+                  "content": "Agent 实验室",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RI5Az",
+              "name": "Docs Notes Navigation",
+              "height": 36,
+              "fill": "#EEF2FF",
+              "cornerRadius": 10,
+              "stroke": "#C7D2FE",
+              "strokeWidth": 1,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "A6cTW",
+                  "name": "Docs Notes Navigation Label",
+                  "fill": "#3730A3",
+                  "content": "文档笔记",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 13,
+                  "fontWeight": "650"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FvWxy",
+          "name": "Docs Notes Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 20,
+          "padding": [
+            24,
+            32,
+            32,
+            32
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "QIrV3",
+              "name": "Documentation Sidebar",
+              "width": 250,
+              "height": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "stroke": "#E2E8F0",
+              "strokeWidth": 1,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#64748B1A",
+                "offset": {
+                  "x": 0,
+                  "y": 12
+                },
+                "blur": 32
+              },
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 18,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x8EVn",
+                  "name": "DocsSidebar Component Label",
+                  "fill": "#EEF2F7",
+                  "cornerRadius": 6,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "padding": [
+                    5,
+                    8
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nZr7b",
+                      "name": "DocsSidebar Label Text",
+                      "fill": "#0891B2",
+                      "content": "DocsSidebar",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Wpdqp",
+                  "name": "Documentation Title",
+                  "fill": "#0F172A",
+                  "content": "文档",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 17,
+                  "fontWeight": "650"
+                },
+                {
+                  "type": "text",
+                  "id": "Moz4c",
+                  "name": "Documentation Caption",
+                  "fill": "#0F172A",
+                  "content": "Agent 工程笔记",
+                  "fontFamily": "$font-ui",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "SnCXn",
+                  "name": "Documentation Menu",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VpJ3D",
+                      "name": "Overview Menu Item",
+                      "width": "fill_container",
+                      "height": 38,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "KlIN0",
+                          "name": "Overview Menu Dot",
+                          "fill": "#0891B2",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "btxLL",
+                          "name": "Overview Menu Label",
+                          "fill": "#475569",
+                          "content": "概览",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "650"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yjWm8",
+                      "name": "Architecture Menu Item",
+                      "width": "fill_container",
+                      "height": 38,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "yJC7y",
+                          "name": "Architecture Menu Dot",
+                          "fill": "#0891B2",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "dMaUr",
+                          "name": "Architecture Menu Label",
+                          "fill": "#475569",
+                          "content": "架构",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dQYUo",
+                      "name": "Agent Flow Menu Item",
+                      "width": "fill_container",
+                      "height": 38,
+                      "fill": "#EEF2FF",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "GrCTj",
+                          "name": "Agent Flow Menu Dot",
+                          "fill": "#0891B2",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "P2NSSQ",
+                          "name": "Agent Flow Menu Label",
+                          "fill": "#475569",
+                          "content": "Agent 流程",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m91b3",
+                      "name": "Skills Menu Item",
+                      "width": "fill_container",
+                      "height": 38,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "rIZh6",
+                          "name": "Skills Menu Dot",
+                          "fill": "#0891B2",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "aQhWH",
+                          "name": "Skills Menu Label",
+                          "fill": "#475569",
+                          "content": "技能",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "c8oFw",
+                      "name": "Runtime Events Menu Item",
+                      "width": "fill_container",
+                      "height": 38,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "WekaM",
+                          "name": "Runtime Events Menu Dot",
+                          "fill": "#0891B2",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "Yq5Gw",
+                          "name": "Runtime Events Menu Label",
+                          "fill": "#475569",
+                          "content": "运行事件",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Hgv5u",
+                      "name": "A2UI Blocks Menu Item",
+                      "width": "fill_container",
+                      "height": 38,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "h5XM6",
+                          "name": "A2UI Blocks Menu Dot",
+                          "fill": "#0891B2",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qu2TY",
+                          "name": "A2UI Blocks Menu Label",
+                          "fill": "#475569",
+                          "content": "A2UI 区块",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "H5Q0n",
+                      "name": "Design Notes Menu Item",
+                      "width": "fill_container",
+                      "height": 38,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 9,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "v7Qfst",
+                          "name": "Design Notes Menu Dot",
+                          "fill": "#0891B2",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "p0ptNw",
+                          "name": "Design Notes Menu Label",
+                          "fill": "#475569",
+                          "content": "设计笔记",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zwXLn",
+                  "name": "Milestone Note",
+                  "width": "fill_container",
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 12,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "d1k1m",
+                      "name": "Milestone Note Label",
+                      "fill": "#0891B2",
+                      "content": "当前里程碑",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lwcHB",
+                      "name": "Milestone Note Text",
+                      "fill": "#475569",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "使用内置电商模拟数据的 Agent Lab 原型。",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-ui",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZEcRT",
+              "name": "Documentation Article",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "stroke": "#E2E8F0",
+              "strokeWidth": 1,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#64748B1A",
+                "offset": {
+                  "x": 0,
+                  "y": 12
+                },
+                "blur": 32
+              },
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                24,
+                26
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GOZqO",
+                  "name": "DocsArticle Component Label",
+                  "fill": "#EEF2F7",
+                  "cornerRadius": 6,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "padding": [
+                    5,
+                    8
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DUoNX",
+                      "name": "DocsArticle Label Text",
+                      "fill": "#0891B2",
+                      "content": "DocsArticle",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "dEvxP",
+                  "name": "Article Eyebrow",
+                  "fill": "#0F172A",
+                  "content": "概览 / AGENT LAB",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 11,
+                  "fontWeight": "650"
+                },
+                {
+                  "type": "text",
+                  "id": "hhF6z",
+                  "name": "Article Title",
+                  "fill": "#0F172A",
+                  "content": "Agent Lab 架构",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 30,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "jjRCv",
+                  "name": "Article Intro",
+                  "fill": "#0F172A",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "InsightBoard 展示如何通过可观察、类型化的 Agent 能力，将自然语言问题转换为经过验证的 BI 仪表盘。",
+                  "lineHeight": 1.55,
+                  "fontFamily": "$font-ui",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "T9SDj",
+                  "name": "Agent Flow Section",
+                  "width": "fill_container",
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 14,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WYjom",
+                      "name": "Agent Flow Heading",
+                      "fill": "#0F172A",
+                      "content": "Agent 流程",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 17,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B6ZTrK",
+                      "name": "Agent Flow Diagram",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ECdi7",
+                          "name": "Prompt Flow Node",
+                          "width": "fill_container",
+                          "height": 56,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 10,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "I5Zp63",
+                              "name": "Prompt Flow Label",
+                              "fill": "#0F172A",
+                              "content": "Prompt",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "nnNZc",
+                          "name": "Flow Arrow One",
+                          "fill": "#94A3B8",
+                          "content": "→",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o46Fur",
+                          "name": "Agent Flow Node",
+                          "width": "fill_container",
+                          "height": 56,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 10,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qymTd",
+                              "name": "Agent Flow Label",
+                              "fill": "#0F172A",
+                              "content": "Agent",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "WO9Rh",
+                          "name": "Flow Arrow Two",
+                          "fill": "#94A3B8",
+                          "content": "→",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w99KU5",
+                          "name": "Typed Skills Flow Node",
+                          "width": "fill_container",
+                          "height": 56,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 10,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pEfjF",
+                              "name": "Typed Skills Flow Label",
+                              "fill": "#0F172A",
+                              "content": "类型化 Skills",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xehrV",
+                          "name": "Flow Arrow Three",
+                          "fill": "#94A3B8",
+                          "content": "→",
+                          "fontFamily": "$font-ui",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "A9UbF4",
+                          "name": "A2UI Blocks Flow Node",
+                          "width": "fill_container",
+                          "height": 56,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 10,
+                          "stroke": "#E2E8F0",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PuJ2P",
+                              "name": "A2UI Blocks Flow Label",
+                              "fill": "#0F172A",
+                              "content": "A2UI 区块",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "650"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "vyLx2",
+                  "name": "Key Decisions Heading",
+                  "fill": "#0F172A",
+                  "content": "关键决策",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 17,
+                  "fontWeight": "650"
+                },
+                {
+                  "type": "frame",
+                  "id": "ct9CT",
+                  "name": "Key Decisions Grid",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MAxKu",
+                      "name": "Structured output Decision",
+                      "width": "fill_container",
+                      "height": 128,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 12,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "J3s0lm",
+                          "name": "Structured output Decision Dot",
+                          "fill": "#0891B2",
+                          "width": 8,
+                          "height": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "X5KwM6",
+                          "name": "Structured output Decision Title",
+                          "fill": "$text-primary",
+                          "content": "结构化输出",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 14,
+                          "fontWeight": "650"
+                        },
+                        {
+                          "type": "text",
+                          "id": "y0bR6l",
+                          "name": "Structured output Decision Body",
+                          "fill": "#475569",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "AI 返回 dashboardPlan，而不是可执行的图表代码。",
+                          "lineHeight": 1.45,
+                          "fontFamily": "$font-ui",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Xlh86",
+                      "name": "Backend validation Decision",
+                      "width": "fill_container",
+                      "height": 128,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 12,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "ftWI1",
+                          "name": "Backend validation Decision Dot",
+                          "fill": "#0891B2",
+                          "width": 8,
+                          "height": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "YtOS6",
+                          "name": "Backend validation Decision Title",
+                          "fill": "$text-primary",
+                          "content": "后端校验",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 14,
+                          "fontWeight": "650"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kMXtg",
+                          "name": "Backend validation Decision Body",
+                          "fill": "#475569",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "字段、Schema 与聚合逻辑均在服务端验证。",
+                          "lineHeight": 1.45,
+                          "fontFamily": "$font-ui",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eShvs",
+                      "name": "Observable runtime Decision",
+                      "width": "fill_container",
+                      "height": 128,
+                      "fill": "#F8FAFC",
+                      "cornerRadius": 12,
+                      "stroke": "#E2E8F0",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "VtweG",
+                          "name": "Observable runtime Decision Dot",
+                          "fill": "#0891B2",
+                          "width": 8,
+                          "height": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "oM8f2",
+                          "name": "Observable runtime Decision Title",
+                          "fill": "$text-primary",
+                          "content": "可观察运行时",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 14,
+                          "fontWeight": "650"
+                        },
+                        {
+                          "type": "text",
+                          "id": "w9QYYp",
+                          "name": "Observable runtime Decision Body",
+                          "fill": "#475569",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "展示事件与工具摘要，不暴露私有推理过程。",
+                          "lineHeight": 1.45,
+                          "fontFamily": "$font-ui",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yaCid",
+                  "name": "Architecture Note",
+                  "width": "fill_container",
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 12,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QJ5XQ",
+                      "name": "Architecture Note Label",
+                      "fill": "#0891B2",
+                      "content": "架构规则",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cqM9n",
+                      "name": "Architecture Note Code",
+                      "fill": "#475569",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Prompt → Agent 编排器 → 类型化 Skills\n→ 已验证 Dashboard Plan → A2UI Renderer",
+                      "lineHeight": 1.55,
+                      "fontFamily": "$font-mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "m7Wiri",
+              "name": "On This Page",
+              "width": 220,
+              "height": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "stroke": "#E2E8F0",
+              "strokeWidth": 1,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#64748B1A",
+                "offset": {
+                  "x": 0,
+                  "y": 12
+                },
+                "blur": 32
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 18,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DjZjJ",
+                  "name": "DocsToc Component Label",
+                  "fill": "#EEF2F7",
+                  "cornerRadius": 6,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "padding": [
+                    5,
+                    8
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qgwP0",
+                      "name": "DocsToc Label Text",
+                      "fill": "#0891B2",
+                      "content": "DocsToc",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "aIGN1",
+                  "name": "On This Page Title",
+                  "fill": "#0F172A",
+                  "content": "本页内容",
+                  "fontFamily": "$font-heading",
+                  "fontSize": 15,
+                  "fontWeight": "650"
+                },
+                {
+                  "type": "frame",
+                  "id": "wbj64",
+                  "name": "Overview Toc Row",
+                  "width": "fill_container",
+                  "gap": 9,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 1,
+                      "id": "b3LkKK",
+                      "name": "Overview Toc Marker",
+                      "fill": "$primary",
+                      "width": 2,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "X0hONT",
+                      "name": "Overview Toc Label",
+                      "fill": "#475569",
+                      "content": "概览",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OIeKv",
+                  "name": "Agent Flow Toc Row",
+                  "width": "fill_container",
+                  "gap": 9,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 1,
+                      "id": "e7jFVF",
+                      "name": "Agent Flow Toc Marker",
+                      "fill": "$border",
+                      "width": 2,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "h1kQDV",
+                      "name": "Agent Flow Toc Label",
+                      "fill": "#475569",
+                      "content": "Agent 流程",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HhkIR",
+                  "name": "Key Decisions Toc Row",
+                  "width": "fill_container",
+                  "gap": 9,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 1,
+                      "id": "WibUR",
+                      "name": "Key Decisions Toc Marker",
+                      "fill": "$border",
+                      "width": 2,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "xdwBV",
+                      "name": "Key Decisions Toc Label",
+                      "fill": "#475569",
+                      "content": "关键决策",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dpGNC",
+                  "name": "Architecture Rule Toc Row",
+                  "width": "fill_container",
+                  "gap": 9,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 1,
+                      "id": "h9IrZ",
+                      "name": "Architecture Rule Toc Marker",
+                      "fill": "$border",
+                      "width": 2,
+                      "height": 18
+                    },
+                    {
+                      "type": "text",
+                      "id": "GDXu3",
+                      "name": "Architecture Rule Toc Label",
+                      "fill": "#475569",
+                      "content": "架构规则",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q56rYk",
+                  "name": "Docs Status",
+                  "width": "fill_container",
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 10,
+                  "stroke": "#E2E8F0",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "N0XUy",
+                      "name": "Docs Status Label",
+                      "fill": "#0891B2",
+                      "content": "文档状态",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "650"
+                    },
+                    {
+                      "type": "text",
+                      "id": "O6dFGF",
+                      "name": "Docs Status Text",
+                      "fill": "#475569",
+                      "content": "6 个章节 · 已更新",
+                      "fontFamily": "$font-ui",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "page-bg": {
+      "type": "color",
+      "value": "#F8FAFC"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "elevated": {
+      "type": "color",
+      "value": "#F1F5F9"
+    },
+    "border": {
+      "type": "color",
+      "value": "#E2E8F0"
+    },
+    "primary": {
+      "type": "color",
+      "value": "#4F46E5"
+    },
+    "primary-hover": {
+      "type": "color",
+      "value": "#4338CA"
+    },
+    "cyan": {
+      "type": "color",
+      "value": "#0891B2"
+    },
+    "success": {
+      "type": "color",
+      "value": "#059669"
+    },
+    "warning": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "error": {
+      "type": "color",
+      "value": "#DC2626"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#0F172A"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#475569"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#64748B"
+    },
+    "code-bg": {
+      "type": "color",
+      "value": "#EEF2F7"
+    },
+    "font-ui": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "Geist Mono"
+    },
+    "blue": {
+      "type": "color",
+      "value": "#2563EB"
+    },
+    "purple": {
+      "type": "color",
+      "value": "#7C3AED"
+    },
+    "chart-cyan": {
+      "type": "color",
+      "value": "#0891B2"
+    },
+    "green": {
+      "type": "color",
+      "value": "#059669"
+    },
+    "amber": {
+      "type": "color",
+      "value": "#D97706"
+    },
+    "red": {
+      "type": "color",
+      "value": "#DC2626"
+    }
+  },
+  "fileToken": "65bb03ed-b28e-4074-959e-71dd4e28801d"
+}
