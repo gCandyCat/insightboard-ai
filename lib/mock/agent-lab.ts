@@ -1,4 +1,7 @@
-import type { A2UIBlock, ActionTraceStep, AgentEvent, ChartPlan } from "@/types";
+import { createRuleBasedDashboard } from "@/lib/skills";
+import { ecommerceDataset, ecommerceOrders } from "@/lib/mock/ecommerce";
+import { defaultUserProfile } from "@/lib/profile";
+import type { ActionTraceStep, AgentEvent } from "@/types";
 
 export type SkillSummary = {
   name: "schemaSkill" | "chartSkill" | "dashboardSkill" | "insightSkill";
@@ -117,138 +120,11 @@ export const mockActionTrace = [
   },
 ] as const satisfies readonly ActionTraceStep[];
 
-const monthlySalesTrendPlan = {
-  title: "月度销售趋势",
-  chartType: "line",
-  dimension: {
-    field: "order_date",
-    label: "订单月份",
-    timeGroup: "month",
-  },
-  metrics: [
-    {
-      field: "sales",
-      aggregation: "sum",
-      label: "销售额",
-    },
-  ],
-  reason: "用户需要管理层仪表盘，折线图适合展示销售增长趋势。",
-} as const satisfies ChartPlan;
+const ruleBasedDashboard = createRuleBasedDashboard({
+  question: "帮我分析这份电商销售数据，生成一个管理层仪表盘",
+  profile: defaultUserProfile,
+  dataset: ecommerceDataset,
+  orders: ecommerceOrders,
+});
 
-const categorySalesPlan = {
-  title: "品类销售额",
-  chartType: "bar",
-  dimension: {
-    field: "category",
-    label: "品类",
-  },
-  metrics: [
-    {
-      field: "sales",
-      aggregation: "sum",
-      label: "销售额",
-    },
-  ],
-  reason: "柱状图适合比较不同商品品类的销售贡献。",
-  sort: {
-    field: "sales",
-    direction: "desc",
-  },
-} as const satisfies ChartPlan;
-
-const regionSalesPlan = {
-  title: "区域销售额",
-  chartType: "pie",
-  dimension: {
-    field: "region",
-    label: "区域",
-  },
-  metrics: [
-    {
-      field: "sales",
-      aggregation: "sum",
-      label: "销售额",
-    },
-  ],
-  reason: "饼图适合快速展示不同区域的销售占比。",
-} as const satisfies ChartPlan;
-
-export const mockDashboardBlocks: readonly A2UIBlock[] = [
-  {
-    id: "kpi-sales",
-    type: "kpi",
-    title: "销售总额",
-    value: 1280000,
-    formattedValue: "¥128万",
-    trend: {
-      direction: "up",
-      label: "+12.4%",
-    },
-  },
-  {
-    id: "kpi-profit",
-    type: "kpi",
-    title: "利润总额",
-    value: 246000,
-    formattedValue: "¥24.6万",
-    trend: {
-      direction: "up",
-      label: "+8.7%",
-    },
-  },
-  {
-    id: "kpi-orders",
-    type: "kpi",
-    title: "订单数",
-    value: 4862,
-    formattedValue: "4,862",
-    trend: {
-      direction: "up",
-      label: "+5.2%",
-    },
-  },
-  {
-    id: "chart-monthly-sales",
-    type: "chart",
-    title: "月度销售趋势",
-    chartType: "line",
-    plan: monthlySalesTrendPlan,
-    summary: "+18.6% 同比",
-  },
-  {
-    id: "chart-category-sales",
-    type: "chart",
-    title: "品类销售额",
-    chartType: "bar",
-    plan: categorySalesPlan,
-  },
-  {
-    id: "chart-region-sales",
-    type: "chart",
-    title: "区域销售额",
-    chartType: "pie",
-    plan: regionSalesPlan,
-  },
-  {
-    id: "insight-management-summary",
-    type: "insight",
-    title: "AI 洞察",
-    items: [
-      {
-        id: "insight-electronics",
-        tone: "positive",
-        text: "电子产品销售额领先，环比增长 18%。",
-      },
-      {
-        id: "insight-east",
-        tone: "neutral",
-        text: "华东区域贡献了总销售额的 40%。",
-      },
-      {
-        id: "insight-apparel-margin",
-        tone: "warning",
-        text: "服饰品类利润率有所下降，建议检查折扣力度。",
-      },
-    ],
-  },
-];
+export const mockDashboardBlocks = ruleBasedDashboard.blocks;
